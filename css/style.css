@@ -1,4 +1,3 @@
-
 /* =========================================
    RESET
 ========================================= */
@@ -29,6 +28,7 @@ a {
     text-decoration: none;
     color: inherit;
 }
+
 * {
     box-sizing: border-box;
 }
@@ -60,7 +60,6 @@ body {
     --border: #eadfbf;
     --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
 }
-
 
 /* =========================================
    COMMON
@@ -99,7 +98,6 @@ body {
     font-weight: 600;
 }
 
-
 /* =========================================
    NAVBAR
 ========================================= */
@@ -120,12 +118,10 @@ body {
     max-width: 1200px;
     margin: auto;
     min-height: 75px;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
-
 
 /* Logo */
 
@@ -138,14 +134,10 @@ body {
 .logo-icon {
     width: 45px;
     height: 45px;
-
-    
     border-radius: 50%;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     font-size: 23px;
 }
 
@@ -157,7 +149,6 @@ body {
     font-size: 11px;
     color: var(--primary-dark);
 }
-
 
 /* Navigation */
 
@@ -180,7 +171,6 @@ body {
     color: var(--primary-dark);
 }
 
-
 /* Dropdown */
 
 .dropdown {
@@ -191,20 +181,15 @@ body {
     position: absolute;
     top: 35px;
     left: 0;
-
     width: 220px;
     padding: 8px;
-
     background: white;
     border: 1px solid var(--border);
     border-radius: 12px;
-
     box-shadow: var(--shadow);
-
     opacity: 0;
     visibility: hidden;
     transform: translateY(10px);
-
     transition: 0.3s;
 }
 
@@ -227,18 +212,14 @@ body {
     color: var(--primary-dark);
 }
 
-
 /* Navbar Button */
 
 .nav-button {
     background: var(--primary);
     color: white;
-
     padding: 11px 22px;
     border-radius: 30px;
-
     font-weight: 600;
-
     transition: 0.3s;
 }
 
@@ -247,19 +228,15 @@ body {
     transform: translateY(-2px);
 }
 
-
 /* Mobile Button */
 
 .menu-btn {
     display: none;
-
     border: none;
     background: transparent;
-
     font-size: 28px;
     cursor: pointer;
 }
-
 
 /* Mobile Menu */
 
@@ -267,36 +244,30 @@ body {
     display: none;
 }
 
-
 /* =========================================
-   HERO
+   ORIGINAL HOME PAGE HERO
 ========================================= */
 
 .hero {
     padding-top: 150px;
     padding-bottom: 100px;
-
-    background:
-        linear-gradient(
-            135deg,
-            #fff8e1,
-            #fff,
-            #fff8e1
-        );
+    background: linear-gradient(
+        135deg,
+        #fff8e1,
+        #fff,
+        #fff8e1
+    );
 }
 
 .hero-container {
     width: 90%;
     max-width: 1200px;
     margin: auto;
-
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 70px;
-
     align-items: center;
 }
-
 
 /* Hero Text */
 
@@ -304,7 +275,6 @@ body {
     color: var(--primary-dark);
     font-weight: 700;
     font-size: 14px;
-
     letter-spacing: 2px;
 }
 
@@ -327,7 +297,6 @@ body {
     font-size: 17px;
 }
 
-
 /* Buttons */
 
 .hero-buttons {
@@ -340,12 +309,9 @@ body {
 .primary-btn,
 .secondary-btn {
     display: inline-block;
-
     padding: 13px 25px;
     border-radius: 30px;
-
     font-weight: 600;
-
     transition: 0.3s;
 }
 
@@ -371,7 +337,6 @@ body {
     transform: translateY(-3px);
 }
 
-
 /* Hero Stats */
 
 .hero-stats {
@@ -390,7 +355,6 @@ body {
     font-size: 13px;
 }
 
-
 /* Hero Image */
 
 .hero-image {
@@ -400,64 +364,46 @@ body {
 .hero-image img {
     height: 500px;
     object-fit: cover;
-
     border-radius: 35px;
-
     box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
-
     animation: slideFromRight 1s ease;
 }
 
 .hero-circle {
     position: absolute;
-
     width: 130px;
     height: 130px;
-
     background: #f7df91;
     border-radius: 50%;
-
     right: -35px;
     top: -35px;
-
     opacity: 0.6;
 }
-
 
 /* Floating Card */
 
 .floating-card {
     position: absolute;
-
     left: -35px;
     bottom: -25px;
-
     background: white;
-
     padding: 17px 20px;
-
     border-radius: 15px;
-
     box-shadow: var(--shadow);
-
     display: flex;
     align-items: center;
     gap: 12px;
-
     animation: floating 3s ease-in-out infinite;
 }
 
 .floating-icon {
     width: 45px;
     height: 45px;
-
     background: var(--light-yellow);
     border-radius: 50%;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     font-size: 22px;
 }
 
@@ -469,7 +415,6 @@ body {
     color: var(--text);
     font-size: 12px;
 }
-
 
 /* =========================================
    INTRODUCTION
@@ -503,17 +448,14 @@ body {
 .text-link {
     display: inline-block;
     margin-top: 10px;
-
     color: var(--primary-dark);
     font-weight: 700;
-
     transition: 0.3s;
 }
 
 .text-link:hover {
     transform: translateX(5px);
 }
-
 
 /* =========================================
    HIGHLIGHTS
@@ -531,15 +473,10 @@ body {
 
 .highlight-card {
     background: white;
-
     padding: 35px 20px;
-
     border-radius: 18px;
-
     text-align: center;
-
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
-
     transition: 0.4s;
 }
 
@@ -562,7 +499,6 @@ body {
     color: var(--text);
 }
 
-
 /* =========================================
    SERVICE & DOCTOR CARDS
 ========================================= */
@@ -576,15 +512,10 @@ body {
 .service-card,
 .doctor-card {
     background: white;
-
     border: 1px solid #eee;
-
     border-radius: 20px;
-
     overflow: hidden;
-
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
-
     transition:
         transform 0.4s ease,
         box-shadow 0.4s ease;
@@ -596,7 +527,6 @@ body {
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
 }
 
-
 /* Card Images */
 
 .card-image,
@@ -607,7 +537,6 @@ body {
 .card-image img {
     height: 220px;
     object-fit: cover;
-
     transition: transform 0.5s ease;
 }
 
@@ -618,14 +547,12 @@ body {
 .doctor-image img {
     height: 330px;
     object-fit: fill;
-
     transition: transform 0.5s ease;
 }
 
 .doctor-card:hover .doctor-image img {
     transform: scale(1.05);
 }
-
 
 /* Card Content */
 
@@ -656,13 +583,9 @@ body {
 .card-content a,
 .doctor-content a {
     display: inline-block;
-
     margin-top: 18px;
-
     color: var(--primary-dark);
-
     font-weight: 700;
-
     transition: 0.3s;
 }
 
@@ -677,14 +600,12 @@ body {
     font-size: 14px;
 }
 
-
 /* Center Button */
 
 .center-button {
     text-align: center;
     margin-top: 45px;
 }
-
 
 /* =========================================
    GALLERY
@@ -703,9 +624,7 @@ body {
 .gallery-grid img {
     height: 260px;
     object-fit: cover;
-
     border-radius: 15px;
-
     transition: 0.5s;
 }
 
@@ -714,18 +633,14 @@ body {
     box-shadow: var(--shadow);
 }
 
-
 /* =========================================
    CTA
 ========================================= */
 
 .cta {
     background: var(--primary);
-
     padding: 80px 20px;
-
     text-align: center;
-
     color: white;
 }
 
@@ -744,7 +659,6 @@ body {
     justify-content: center;
     gap: 15px;
     flex-wrap: wrap;
-
     margin-top: 30px;
 }
 
@@ -753,7 +667,6 @@ body {
     padding: 13px 25px;
     border-radius: 30px;
     font-weight: 700;
-
     transition: 0.3s;
 }
 
@@ -775,7 +688,6 @@ body {
     color: var(--primary-dark);
 }
 
-
 /* =========================================
    FOOTER
 ========================================= */
@@ -787,10 +699,8 @@ body {
 
 .footer-grid {
     padding: 70px 0;
-
     display: grid;
     grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
-
     gap: 45px;
 }
 
@@ -818,9 +728,7 @@ body {
 .footer-grid > div > a {
     display: block;
     margin-bottom: 10px;
-
     font-size: 14px;
-
     transition: 0.3s;
 }
 
@@ -835,15 +743,10 @@ body {
 
 .footer-whatsapp {
     display: inline-block !important;
-
     background: var(--primary);
-
     color: white !important;
-
     padding: 10px 18px;
-
     border-radius: 25px;
-
     margin-top: 10px;
 }
 
@@ -853,14 +756,10 @@ body {
 
 .footer-bottom {
     border-top: 1px solid #3a3a3a;
-
     padding: 20px;
-
     text-align: center;
-
     font-size: 13px;
 }
-
 
 /* =========================================
    ANIMATIONS
@@ -876,13 +775,11 @@ body {
     animation: slideFromRight 1s ease forwards;
 }
 
-
 /* Cards */
 
 .reveal-card {
     opacity: 1;
     transform: translateX(0);
-
     transition:
         opacity 0.7s ease,
         transform 0.7s ease;
@@ -898,11 +795,9 @@ body {
     transform: translateX(0);
 }
 
-
 /* Keyframes */
 
 @keyframes fadeUp {
-
     from {
         opacity: 0;
         transform: translateY(40px);
@@ -912,12 +807,9 @@ body {
         opacity: 1;
         transform: translateY(0);
     }
-
 }
 
-
 @keyframes slideFromRight {
-
     from {
         opacity: 0;
         transform: translateX(80px);
@@ -927,12 +819,9 @@ body {
         opacity: 1;
         transform: translateX(0);
     }
-
 }
 
-
 @keyframes floating {
-
     0%,
     100% {
         transform: translateY(0);
@@ -941,9 +830,7 @@ body {
     50% {
         transform: translateY(-12px);
     }
-
 }
-
 
 /* =========================================
    RESPONSIVE
@@ -963,16 +850,13 @@ body {
     .mobile-menu {
         width: 100%;
         background: white;
-
         padding: 20px 5%;
-
         border-top: 1px solid #eee;
     }
 
     .mobile-menu a {
         display: block;
         padding: 12px 0;
-
         border-bottom: 1px solid #eee;
     }
 
@@ -983,14 +867,10 @@ body {
     .mobile-whatsapp {
         background: var(--primary);
         color: white;
-
         text-align: center;
-
         border-radius: 25px;
-
         margin-top: 10px;
     }
-
 
     .hero-container,
     .intro-grid {
@@ -1021,9 +901,7 @@ body {
     .footer-grid {
         grid-template-columns: repeat(2, 1fr);
     }
-
 }
-
 
 @media (max-width: 650px) {
 
@@ -1081,9 +959,7 @@ body {
     .cta h2 {
         font-size: 30px;
     }
-
 }
-
 
 /* Accessibility */
 
@@ -1097,9 +973,7 @@ body {
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
     }
-
 }
-
 /* =========================================
    SERVICES PAGE
 ========================================= */
@@ -1107,18 +981,14 @@ body {
 .service-page-hero {
     padding-top: 150px;
     padding-bottom: 80px;
-
-    background:
-        linear-gradient(
-            135deg,
-            #fff8e1,
-            #ffffff,
-            #fff8e1
-        );
-
+    background: linear-gradient(
+        135deg,
+        #fff8e1,
+        #ffffff,
+        #fff8e1
+    );
     text-align: center;
 }
-
 
 /* Services container */
 
@@ -1128,24 +998,16 @@ body {
     gap: 50px;
 }
 
-
 /* Full service card */
 
 .full-service-card {
     display: grid;
     grid-template-columns: 1fr 1fr;
-
     background: white;
-
     border: 1px solid #eee;
-
     border-radius: 25px;
-
     overflow: hidden;
-
-    box-shadow:
-        0 8px 30px rgba(0, 0, 0, 0.07);
-
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
     transition:
         transform 0.4s ease,
         box-shadow 0.4s ease;
@@ -1153,11 +1015,8 @@ body {
 
 .full-service-card:hover {
     transform: translateY(-6px);
-
-    box-shadow:
-        0 20px 45px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.12);
 }
-
 
 /* Alternate cards */
 
@@ -1170,7 +1029,6 @@ body {
     direction: ltr;
 }
 
-
 /* Service image */
 
 .full-service-image {
@@ -1181,18 +1039,14 @@ body {
     width: 100%;
     height: 100%;
     min-height: 430px;
-
     object-fit: cover;
-
-    transition:
-        transform 0.6s ease;
+    transition: transform 0.6s ease;
 }
 
 .full-service-card:hover
 .full-service-image img {
     transform: scale(1.06);
 }
-
 
 /* Service content */
 
@@ -1203,96 +1057,67 @@ body {
 
 .full-service-content .card-breadcrumb {
     color: var(--primary-dark);
-
     font-size: 13px;
     font-weight: 600;
-
     margin-bottom: 15px;
 }
-
 
 .service-number {
     display: inline-flex;
-
     width: 45px;
     height: 45px;
-
     align-items: center;
     justify-content: center;
-
     background: var(--light-yellow);
-
     color: var(--primary-dark);
-
     border-radius: 50%;
-
     font-size: 14px;
     font-weight: 700;
-
     margin-bottom: 15px;
 }
-
 
 .full-service-content h2 {
     font-size: 32px;
-
     color: var(--dark);
-
     margin-bottom: 15px;
 }
 
-
 .full-service-content > p:not(.card-breadcrumb) {
     color: var(--text);
-
     line-height: 1.8;
-
     margin-bottom: 20px;
 }
-
 
 /* Service list */
 
 .full-service-content ul {
     list-style: none;
-
     display: grid;
     gap: 10px;
-
     margin-bottom: 25px;
 }
 
 .full-service-content li {
     color: #555;
-
     font-size: 14px;
 }
-
 
 /* Service button */
 
 .service-contact-btn {
     display: inline-block;
-
     background: var(--primary);
-
     color: white;
-
     padding: 12px 22px;
-
     border-radius: 25px;
-
     font-weight: 600;
-
     transition: 0.3s;
 }
 
 .service-contact-btn:hover {
     background: var(--primary-dark);
-
     transform: translateX(5px);
 }
-
 
 /* =========================================
    SERVICES RESPONSIVE
@@ -1303,7 +1128,6 @@ body {
     .full-service-card,
     .full-service-card.reverse {
         grid-template-columns: 1fr;
-
         direction: ltr;
     }
 
@@ -1315,9 +1139,7 @@ body {
     .full-service-content {
         padding: 30px;
     }
-
 }
-
 
 @media (max-width: 600px) {
 
@@ -1337,15 +1159,13 @@ body {
     .full-service-image img {
         height: 280px;
     }
-
 }
-/* from here */
+
 /* ==========================================
    SMILE CARE DENTAL CLINIC
    ADDITIONAL PAGES STYLESHEET
    Theme: Yellow, White and Gold
 ========================================== */
-
 
 /* ==========================================
    COMMON PAGE HERO
@@ -1380,7 +1200,6 @@ body {
     font-size: 16px;
 }
 
-
 /* ==========================================
    DOCTORS PAGE
 ========================================== */
@@ -1393,29 +1212,20 @@ body {
     display: grid;
     grid-template-columns: 38% 62%;
     align-items: stretch;
-
     background: #ffffff;
-
     border: 1px solid #eee5d2;
     border-radius: 22px;
-
     overflow: hidden;
-
     margin-bottom: 45px;
-
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
-
     transition: 0.4s ease;
-
     scroll-margin-top: 110px;
 }
 
 .doctor-profile-card:hover {
     transform: translateY(-5px);
-
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
 }
-
 
 /* Doctor Photo */
 
@@ -1429,12 +1239,9 @@ body {
     width: 100%;
     height: 100%;
     min-height: 450px;
-
     object-fit: cover;
     object-position: center top;
-
     display: block;
-
     transition: transform 0.5s ease;
 }
 
@@ -1442,32 +1249,25 @@ body {
     transform: scale(1.04);
 }
 
-
 /* Doctor Information */
 
 .profile-details {
     padding: 45px 50px;
-
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-
     justify-content: center;
 }
 
 .doctor-label {
     display: inline-block;
-
     background: #fff3cc;
     color: #a97800;
-
     padding: 8px 16px;
     border-radius: 20px;
-
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 1px;
-
     margin-bottom: 15px;
 }
 
@@ -1487,17 +1287,14 @@ body {
 .profile-divider {
     width: 65px;
     height: 3px;
-
     background: var(--primary);
     border-radius: 10px;
-
     margin-bottom: 22px;
 }
 
 .profile-details h3 {
     font-size: 18px;
     color: var(--dark);
-
     margin-bottom: 10px;
     margin-top: 8px;
 }
@@ -1508,7 +1305,6 @@ body {
     line-height: 1.8;
     margin-bottom: 12px;
 }
-
 
 /* Doctor Specialities */
 
@@ -1521,23 +1317,18 @@ body {
 .doctor-specialities li {
     color: var(--text);
     font-size: 14px;
-
     margin-bottom: 9px;
-
     position: relative;
     padding-left: 25px;
 }
 
 .doctor-specialities li::before {
     content: "✓";
-
     position: absolute;
     left: 0;
-
     color: var(--primary-dark);
     font-weight: bold;
 }
-
 
 /* ==========================================
    DOCTOR RESPONSIVE DESIGN
@@ -1561,7 +1352,6 @@ body {
     .profile-image img {
         min-height: 400px;
     }
-
 }
 
 @media (max-width: 650px) {
@@ -1595,9 +1385,7 @@ body {
     .profile-details > p:not(.doctor-qualification) {
         font-size: 14px;
     }
-
 }
-
 
 /* ==========================================
    DOCTOR PAGE NOTE SECTION
@@ -1610,7 +1398,6 @@ body {
 .note-grid {
     display: grid;
     grid-template-columns: 1.2fr 0.8fr;
-
     gap: 40px;
     align-items: center;
 }
@@ -1628,15 +1415,12 @@ body {
 
 .note-art {
     min-height: 260px;
-
     border-radius: 25px;
     background: var(--light-yellow);
-
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-
     color: var(--primary-dark);
     font-size: 100px;
 }
@@ -1646,7 +1430,6 @@ body {
     font-weight: 700;
 }
 
-
 /* ==========================================
    ABOUT US PAGE
 ========================================== */
@@ -1654,7 +1437,6 @@ body {
 .about-intro {
     display: grid;
     grid-template-columns: 1fr 1fr;
-
     gap: 65px;
     align-items: center;
 }
@@ -1662,11 +1444,8 @@ body {
 .about-photo img {
     width: 100%;
     height: 440px;
-
     object-fit: cover;
-
     border-radius: 25px;
-
     box-shadow: var(--shadow);
 }
 
@@ -1686,7 +1465,6 @@ body {
     margin-top: 10px;
 }
 
-
 /* About Values */
 
 .about-values {
@@ -1701,14 +1479,10 @@ body {
 
 .value-card {
     padding: 35px 28px;
-
     background: #ffffff;
-
     border: 1px solid var(--border);
     border-radius: 20px;
-
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.045);
-
     transition: 0.3s ease;
 }
 
@@ -1732,22 +1506,16 @@ body {
     line-height: 1.7;
 }
 
-
 /* About Visit Section */
 
 .about-visit {
     display: flex;
-
     align-items: center;
     justify-content: space-between;
-
     gap: 30px;
-
     padding: 38px;
-
     border: 1px solid var(--border);
     border-radius: 22px;
-
     background: var(--very-light-yellow);
 }
 
@@ -1765,7 +1533,6 @@ body {
     flex-shrink: 0;
 }
 
-
 /* ==========================================
    FAQ PAGE
 ========================================== */
@@ -1773,20 +1540,16 @@ body {
 .faq-layout {
     display: grid;
     grid-template-columns: 0.8fr 1.2fr;
-
     gap: 55px;
     align-items: start;
 }
-
 
 /* FAQ Side Panel */
 
 .faq-aside {
     background: var(--light-yellow);
-
     padding: 35px;
     border-radius: 22px;
-
     position: sticky;
     top: 110px;
 }
@@ -1809,7 +1572,6 @@ body {
     margin-top: 20px;
 }
 
-
 /* FAQ Questions */
 
 .faq-list {
@@ -1820,28 +1582,21 @@ body {
 .faq-item {
     border: 1px solid var(--border);
     border-radius: 15px;
-
     background: #ffffff;
     overflow: hidden;
-
     box-shadow: 0 5px 18px rgba(0, 0, 0, 0.035);
 }
 
 .faq-item summary {
     cursor: pointer;
     list-style: none;
-
     padding: 20px 22px;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     gap: 15px;
-
     font-weight: 700;
     color: var(--dark);
-
     transition: 0.3s ease;
 }
 
@@ -1852,7 +1607,6 @@ body {
 .faq-item summary span {
     color: var(--primary-dark);
     font-size: 20px;
-
     transition: 0.2s;
 }
 
@@ -1866,13 +1620,10 @@ body {
 
 .faq-answer {
     padding: 0 22px 20px;
-
     color: var(--text);
-
     line-height: 1.75;
     font-size: 14px;
 }
-
 
 /* ==========================================
    CONTACT PAGE
@@ -1881,7 +1632,6 @@ body {
 .contact-layout {
     display: grid;
     grid-template-columns: 1fr 1fr;
-
     gap: 55px;
     align-items: stretch;
 }
@@ -1898,33 +1648,24 @@ body {
     margin: 12px 0 18px;
 }
 
-
 /* Contact Details */
 
 .contact-line {
     display: flex;
-
     gap: 16px;
     align-items: center;
-
     padding: 17px 0;
-
     border-bottom: 1px solid #eee7d7;
-
     text-decoration: none;
 }
 
 .contact-line > span {
     width: 48px;
     height: 48px;
-
     border-radius: 50%;
-
     display: grid;
     place-items: center;
-
     background: var(--light-yellow);
-
     font-size: 21px;
     flex-shrink: 0;
 }
@@ -1943,14 +1684,11 @@ body {
     margin-top: 3px;
 }
 
-
 /* Contact Hours */
 
 .contact-hours {
     margin-top: 24px;
-
     padding: 20px;
-
     background: var(--very-light-yellow);
     border-radius: 14px;
 }
@@ -1965,25 +1703,19 @@ body {
     line-height: 1.7;
 }
 
-
 /* Contact Right Panel */
 
 .contact-panel {
     padding: 42px;
-
     border-radius: 25px;
-
     background: linear-gradient(
         145deg,
         #fff8e1,
         #ffffff
     );
-
     border: 1px solid var(--border);
-
     display: flex;
     flex-direction: column;
-
     align-items: flex-start;
     justify-content: center;
 }
@@ -1991,23 +1723,19 @@ body {
 .contact-panel-icon {
     width: 65px;
     height: 65px;
-
     display: grid;
     place-items: center;
-
     background: #ffffff;
     border-radius: 50%;
-
     font-size: 32px;
     margin-bottom: 20px;
-
     box-shadow: var(--shadow);
 }
+/* Contact Panel Content */
 
 .contact-panel h2 {
     font-size: 34px;
     line-height: 1.2;
-
     margin: 12px 0;
 }
 
@@ -2021,7 +1749,6 @@ body {
     margin-top: 12px;
 }
 
-
 /* ==========================================
    CONTACT MAP SECTION
 ========================================== */
@@ -2033,7 +1760,6 @@ body {
 .map-placeholder .container {
     display: grid;
     grid-template-columns: 1fr 1fr;
-
     align-items: center;
     gap: 35px;
 }
@@ -2050,9 +1776,7 @@ body {
 
 .map-art {
     min-height: 190px;
-
     border-radius: 20px;
-
     background: repeating-linear-gradient(
         45deg,
         #fff8e1,
@@ -2060,15 +1784,11 @@ body {
         #fffdf4 14px,
         #fffdf4 28px
     );
-
     border: 1px solid var(--border);
-
     display: flex;
     flex-direction: column;
-
     align-items: center;
     justify-content: center;
-
     font-size: 50px;
     color: var(--primary-dark);
 }
@@ -2077,7 +1797,6 @@ body {
     font-size: 15px;
     font-weight: 700;
 }
-
 
 /* ==========================================
    TABLET RESPONSIVE DESIGN
@@ -2109,9 +1828,7 @@ body {
     .contact-panel {
         padding: 35px;
     }
-
 }
-
 
 /* ==========================================
    MOBILE RESPONSIVE DESIGN
@@ -2128,7 +1845,6 @@ body {
     .inner-hero h1 {
         font-size: 36px;
     }
-
 
     /* Doctor Cards */
 
@@ -2162,7 +1878,6 @@ body {
         font-size: 14px;
     }
 
-
     /* About Page */
 
     .about-intro {
@@ -2177,13 +1892,11 @@ body {
         height: 300px;
     }
 
-
     /* Values */
 
     .value-grid {
         grid-template-columns: 1fr;
     }
-
 
     /* About Visit */
 
@@ -2201,7 +1914,6 @@ body {
         margin-top: 20px;
     }
 
-
     /* Note Section */
 
     .note-grid h2 {
@@ -2212,7 +1924,6 @@ body {
         min-height: 200px;
         font-size: 75px;
     }
-
 
     /* FAQ */
 
@@ -2228,7 +1939,6 @@ body {
     .faq-answer {
         padding: 0 17px 17px;
     }
-
 
     /* Contact */
 
@@ -2247,334 +1957,52 @@ body {
     .map-placeholder h2 {
         font-size: 27px;
     }
-
 }
-
 
 /* ==========================================
    END OF ADDITIONAL PAGES CSS
 ========================================== */
 
 
-/* this */
-
 /* =========================================
-   PREMIUM HERO SECTION
-   Smile Care Dental Clinic
+   WEBSITE OUTER MARGIN AND GOLD BORDER
 ========================================= */
 
-.hero {
-    width: 100%;
-    min-height: 680px;
-    height: 90vh;
-    max-height: 850px;
-    padding: 0;
-    background: #29251b;
-    position: relative;
-    overflow: hidden;
+html {
+    background-color: #f5f1e7;
 }
 
-.hero-container {
-    width: 100%;
-    height: 100%;
-    min-height: 680px;
-    max-width: none;
-    display: block;
-    position: relative;
-}
-
-/* Background Image */
-
-.hero-image {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    max-width: none;
-    z-index: 0;
+body {
     margin: 0;
+    padding: 12px;
+    border: 2px solid #d4a017;
+    background-color: #ffffff;
+    min-height: 100vh;
+    overflow-x: hidden;
 }
 
-.hero-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 0;
-    display: block;
-    box-shadow: none;
+.navbar {
+    top: 12px;
+    left: 12px;
+    width: calc(100% - 24px);
 }
 
-/* Dark Image Overlay */
-
-.hero-image::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-
-    background: linear-gradient(
-        90deg,
-        rgba(35, 29, 20, 0.94) 0%,
-        rgba(35, 29, 20, 0.82) 30%,
-        rgba(35, 29, 20, 0.40) 60%,
-        rgba(35, 29, 20, 0.10) 100%
-    );
+img {
+    max-width: 100%;
 }
 
-/* Decorative Circle */
-
-.hero-circle {
-    display: none;
-}
-
-/* Left Content */
-
-.hero-content {
-    position: relative;
-    z-index: 2;
-
-    width: 90%;
-    max-width: 1300px;
-
-    margin: auto;
-    padding: 130px 0 80px;
-
-    color: white;
-    animation: fadeUp 1s ease;
-}
-
-/* Small Heading */
-
-.small-heading {
-    color: #e8c56b;
-
-    font-size: 13px;
-    font-weight: 500;
-
-    letter-spacing: 4px;
-    text-transform: uppercase;
-
-    margin-bottom: 25px;
-}
-
-/* Main Heading */
-
-.hero h1 {
-    color: #fffdf7;
-
-    font-family: Georgia, serif;
-    font-size: clamp(50px, 6.5vw, 82px);
-
-    font-weight: 400;
-    line-height: 0.98;
-
-    max-width: 650px;
-    margin-bottom: 25px;
-}
-
-.hero h1 span {
-    display: block;
-    color: #e5c477;
-}
-
-/* Description */
-
-.hero-description {
-    color: #eee9df;
-
-    max-width: 440px;
-
-    font-size: 16px;
-    line-height: 1.9;
-
-    margin-top: 20px;
-}
-
-/* Buttons */
-
-.hero-buttons {
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
-
-    margin-top: 32px;
-}
-
-.primary-btn {
-    background: var(--primary);
-
-    color: white;
-
-    padding: 15px 27px;
-
-    border-radius: 2px;
-
-    font-size: 12px;
-    font-weight: 600;
-
-    letter-spacing: 1px;
-    text-transform: uppercase;
-
-    transition: 0.3s;
-}
-
-.primary-btn:hover {
-    background: var(--primary-dark);
-    transform: translateY(-3px);
-}
-
-.secondary-btn {
-    background: transparent;
-
-    border: 1px solid #e5c477;
-
-    color: white;
-
-    padding: 14px 27px;
-
-    border-radius: 2px;
-
-    font-size: 12px;
-    font-weight: 600;
-
-    letter-spacing: 1px;
-    text-transform: uppercase;
-
-    transition: 0.3s;
-}
-
-.secondary-btn:hover {
-    background: var(--primary);
-    border-color: var(--primary);
-    color: white;
-}
-
-/* Hide Existing Statistics */
-
-.hero-stats {
-    display: none;
-}
-
-/* Floating Dental Care Card */
-
-.floating-card {
-    position: absolute;
-
-    right: 45px;
-    left: auto;
-    bottom: 35px;
-
-    z-index: 3;
-
-    display: flex;
-    align-items: center;
-    gap: 15px;
-
-    padding: 17px 22px;
-
-    background: rgba(255, 252, 242, 0.95);
-
-    border-radius: 5px;
-
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
-
-    animation: floating 3s ease-in-out infinite;
-}
-
-.floating-icon {
-    width: 48px;
-    height: 48px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    background: #fff0c2;
-
-    border-radius: 50%;
-
-    font-size: 24px;
-}
-
-.floating-card strong {
-    color: #29251b;
-    font-size: 14px;
-}
-
-.floating-card p {
-    color: #777064;
-    font-size: 12px;
-    margin-top: 5px;
-}
-
-
-/* =========================================
-   HERO RESPONSIVE DESIGN
-========================================= */
-
-@media (max-width: 1000px) {
-
-    .hero {
-        height: 750px;
-        min-height: 650px;
-    }
-
-    .hero-container {
-        min-height: 650px;
-    }
-
-    .hero-content {
-        padding-top: 160px;
-    }
-
-    .hero h1 {
-        font-size: 60px;
-    }
-
-}
+/* Mobile Border */
 
 @media (max-width: 650px) {
 
-    .hero {
-        height: 700px;
-        min-height: 600px;
+    body {
+        padding: 5px;
+        border-width: 1px;
     }
 
-    .hero-container {
-        min-height: 600px;
+    .navbar {
+        top: 5px;
+        left: 5px;
+        width: calc(100% - 10px);
     }
-
-    .hero-content {
-        width: 88%;
-        padding-top: 145px;
-    }
-
-    .hero h1 {
-        font-size: 46px;
-        line-height: 1.05;
-    }
-
-    .hero-description {
-        font-size: 14px;
-        max-width: 350px;
-    }
-
-    .hero-image::after {
-        background: rgba(35, 29, 20, 0.65);
-    }
-
-    .hero-buttons {
-        gap: 12px;
-    }
-
-    .primary-btn,
-    .secondary-btn {
-        padding: 13px 18px;
-        font-size: 11px;
-    }
-
-    .floating-card {
-        display: none;
-    }
-
 }
