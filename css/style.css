@@ -125,7 +125,7 @@ a {
     width: 45px;
     height: 45px;
 
-    background: var(--light-yellow);
+    
     border-radius: 50%;
 
     display: flex;
@@ -603,7 +603,7 @@ a {
 
 .doctor-image img {
     height: 330px;
-    object-fit: cover;
+    object-fit: fill;
 
     transition: transform 0.5s ease;
 }
@@ -2242,3 +2242,325 @@ a {
 ========================================== */
 
 
+/* this */
+
+/* =========================================
+   PREMIUM HERO SECTION
+   Smile Care Dental Clinic
+========================================= */
+
+.hero {
+    width: 100%;
+    min-height: 680px;
+    height: 90vh;
+    max-height: 850px;
+    padding: 0;
+    background: #29251b;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-container {
+    width: 100%;
+    height: 100%;
+    min-height: 680px;
+    max-width: none;
+    display: block;
+    position: relative;
+}
+
+/* Background Image */
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    z-index: 0;
+    margin: 0;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 0;
+    display: block;
+    box-shadow: none;
+}
+
+/* Dark Image Overlay */
+
+.hero-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(35, 29, 20, 0.94) 0%,
+        rgba(35, 29, 20, 0.82) 30%,
+        rgba(35, 29, 20, 0.40) 60%,
+        rgba(35, 29, 20, 0.10) 100%
+    );
+}
+
+/* Decorative Circle */
+
+.hero-circle {
+    display: none;
+}
+
+/* Left Content */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    width: 90%;
+    max-width: 1300px;
+
+    margin: auto;
+    padding: 130px 0 80px;
+
+    color: white;
+    animation: fadeUp 1s ease;
+}
+
+/* Small Heading */
+
+.small-heading {
+    color: #e8c56b;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    letter-spacing: 4px;
+    text-transform: uppercase;
+
+    margin-bottom: 25px;
+}
+
+/* Main Heading */
+
+.hero h1 {
+    color: #fffdf7;
+
+    font-family: Georgia, serif;
+    font-size: clamp(50px, 6.5vw, 82px);
+
+    font-weight: 400;
+    line-height: 0.98;
+
+    max-width: 650px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #e5c477;
+}
+
+/* Description */
+
+.hero-description {
+    color: #eee9df;
+
+    max-width: 440px;
+
+    font-size: 16px;
+    line-height: 1.9;
+
+    margin-top: 20px;
+}
+
+/* Buttons */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+
+    margin-top: 32px;
+}
+
+.primary-btn {
+    background: var(--primary);
+
+    color: white;
+
+    padding: 15px 27px;
+
+    border-radius: 2px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    background: transparent;
+
+    border: 1px solid #e5c477;
+
+    color: white;
+
+    padding: 14px 27px;
+
+    border-radius: 2px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    transition: 0.3s;
+}
+
+.secondary-btn:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+/* Hide Existing Statistics */
+
+.hero-stats {
+    display: none;
+}
+
+/* Floating Dental Care Card */
+
+.floating-card {
+    position: absolute;
+
+    right: 45px;
+    left: auto;
+    bottom: 35px;
+
+    z-index: 3;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 17px 22px;
+
+    background: rgba(255, 252, 242, 0.95);
+
+    border-radius: 5px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+
+    animation: floating 3s ease-in-out infinite;
+}
+
+.floating-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #fff0c2;
+
+    border-radius: 50%;
+
+    font-size: 24px;
+}
+
+.floating-card strong {
+    color: #29251b;
+    font-size: 14px;
+}
+
+.floating-card p {
+    color: #777064;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+
+/* =========================================
+   HERO RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .hero {
+        height: 750px;
+        min-height: 650px;
+    }
+
+    .hero-container {
+        min-height: 650px;
+    }
+
+    .hero-content {
+        padding-top: 160px;
+    }
+
+    .hero h1 {
+        font-size: 60px;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .hero {
+        height: 700px;
+        min-height: 600px;
+    }
+
+    .hero-container {
+        min-height: 600px;
+    }
+
+    .hero-content {
+        width: 88%;
+        padding-top: 145px;
+    }
+
+    .hero h1 {
+        font-size: 46px;
+        line-height: 1.05;
+    }
+
+    .hero-description {
+        font-size: 14px;
+        max-width: 350px;
+    }
+
+    .hero-image::after {
+        background: rgba(35, 29, 20, 0.65);
+    }
+
+    .hero-buttons {
+        gap: 12px;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        padding: 13px 18px;
+        font-size: 11px;
+    }
+
+    .floating-card {
+        display: none;
+    }
+
+}
