@@ -278,6 +278,7 @@ a {
 
 .hero {
     position: relative;
+
     width: 100%;
     min-height: calc(100vh - 24px);
 
@@ -289,26 +290,15 @@ a {
     background-image:
         linear-gradient(
             90deg,
-            rgba(0, 0, 0, 0.45) 0%,
-            rgba(0, 0, 0, 0.25) 45%,
-            rgba(0, 0, 0, 0.05) 100%
+            rgba(0, 0, 0, 0.72) 0%,
+            rgba(0, 0, 0, 0.52) 45%,
+            rgba(0, 0, 0, 0.15) 100%
         ),
         url("../images/hero.png");
-
+    opacity: 0.8;
     background-size: cover;
-    background-position: center center;
+    background-position: center;
     background-repeat: no-repeat;
-}
-
-/* Mobile responsive */
-@media (max-width: 650px) {
-    .hero {
-        min-height: 100vh;
-        padding: 130px 20px 60px;
-
-        background-size: cover;
-        background-position: center center;
-    }
 }
 
 /* Hero Container */
