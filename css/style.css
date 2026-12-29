@@ -1,3 +1,4 @@
+
 /* =========================================
    RESET
 ========================================= */
@@ -10,6 +11,7 @@
 
 html {
     scroll-behavior: smooth;
+    background: #f5f1e7;
 }
 
 body {
@@ -17,37 +19,23 @@ body {
     color: #222;
     background: #fff;
     line-height: 1.6;
+    margin: 0;
+    padding: 12px;
+    border: 2px solid #d4a017;
+    min-height: 100vh;
+    overflow-x: hidden;
 }
 
 img {
     display: block;
     width: 100%;
+    max-width: 100%;
 }
 
 a {
     text-decoration: none;
     color: inherit;
 }
-
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    padding: 0;
-}
-
-.container {
-    width: 90%;
-    max-width: 1200px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-/* =========================================
-   VARIABLES
-========================================= */
 
 :root {
     --primary: #d4a017;
@@ -104,9 +92,9 @@ body {
 
 .navbar {
     position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
+    top: 12px;
+    left: 12px;
+    width: calc(100% - 24px);
     background: rgba(255, 255, 255, 0.96);
     backdrop-filter: blur(10px);
     box-shadow: 0 2px 15px rgba(0, 0, 0, 0.06);
@@ -122,8 +110,6 @@ body {
     align-items: center;
     justify-content: space-between;
 }
-
-/* Logo */
 
 .logo {
     display: flex;
@@ -150,8 +136,6 @@ body {
     color: var(--primary-dark);
 }
 
-/* Navigation */
-
 .nav-links {
     display: flex;
     align-items: center;
@@ -170,8 +154,6 @@ body {
 .nav-links .active {
     color: var(--primary-dark);
 }
-
-/* Dropdown */
 
 .dropdown {
     position: relative;
@@ -212,8 +194,6 @@ body {
     color: var(--primary-dark);
 }
 
-/* Navbar Button */
-
 .nav-button {
     background: var(--primary);
     color: white;
@@ -228,8 +208,6 @@ body {
     transform: translateY(-2px);
 }
 
-/* Mobile Button */
-
 .menu-btn {
     display: none;
     border: none;
@@ -238,41 +216,61 @@ body {
     cursor: pointer;
 }
 
-/* Mobile Menu */
-
 .mobile-menu {
     display: none;
 }
 
 /* =========================================
-   ORIGINAL HOME PAGE HERO
+   HOME PAGE HERO - FULL SCREEN BACKGROUND
 ========================================= */
 
 .hero {
-    padding-top: 150px;
-    padding-bottom: 100px;
-    background: linear-gradient(
-        135deg,
-        #fff8e1,
-        #fff,
-        #fff8e1
-    );
+    position: relative;
+
+    width: 100%;
+    min-height: calc(100vh - 24px);
+
+    padding: 150px 0 90px;
+
+    display: flex;
+    align-items: center;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.72) 0%,
+            rgba(0, 0, 0, 0.52) 45%,
+            rgba(0, 0, 0, 0.15) 100%
+        ),
+        url("../images/hero.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
+
+/* Hero Container */
 
 .hero-container {
     width: 90%;
     max-width: 1200px;
     margin: auto;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 70px;
-    align-items: center;
+
+    display: block;
+
+    position: relative;
+    z-index: 2;
 }
 
 /* Hero Text */
 
+.hero-content {
+    max-width: 650px;
+    animation: fadeUp 0.9s ease forwards;
+}
+
 .small-heading {
-    color: var(--primary-dark);
+    color: #f5cc55;
     font-weight: 700;
     font-size: 14px;
     letter-spacing: 2px;
@@ -282,22 +280,22 @@ body {
     font-size: 58px;
     line-height: 1.1;
     margin-top: 15px;
-    color: var(--dark);
+    color: white;
 }
 
 .hero h1 span {
     display: block;
-    color: var(--primary);
+    color: #f5c542;
 }
 
 .hero-description {
-    color: var(--text);
+    color: rgba(255, 255, 255, 0.9);
     max-width: 600px;
     margin-top: 25px;
     font-size: 17px;
 }
 
-/* Buttons */
+/* Hero Buttons */
 
 .hero-buttons {
     display: flex;
@@ -327,13 +325,13 @@ body {
 }
 
 .secondary-btn {
-    border: 2px solid var(--primary);
-    color: var(--primary-dark);
+    border: 2px solid white;
+    color: white;
 }
 
 .secondary-btn:hover {
-    background: var(--primary);
-    color: white;
+    background: white;
+    color: var(--primary-dark);
     transform: translateY(-3px);
 }
 
@@ -346,74 +344,19 @@ body {
 }
 
 .hero-stats h3 {
-    color: var(--primary-dark);
+    color: #f5c542;
     font-size: 27px;
 }
 
 .hero-stats p {
-    color: var(--text);
+    color: white;
     font-size: 13px;
 }
 
-/* Hero Image */
+/* Hide Old Hero Image */
 
 .hero-image {
-    position: relative;
-}
-
-.hero-image img {
-    height: 500px;
-    object-fit: cover;
-    border-radius: 35px;
-    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
-    animation: slideFromRight 1s ease;
-}
-
-.hero-circle {
-    position: absolute;
-    width: 130px;
-    height: 130px;
-    background: #f7df91;
-    border-radius: 50%;
-    right: -35px;
-    top: -35px;
-    opacity: 0.6;
-}
-
-/* Floating Card */
-
-.floating-card {
-    position: absolute;
-    left: -35px;
-    bottom: -25px;
-    background: white;
-    padding: 17px 20px;
-    border-radius: 15px;
-    box-shadow: var(--shadow);
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    animation: floating 3s ease-in-out infinite;
-}
-
-.floating-icon {
-    width: 45px;
-    height: 45px;
-    background: var(--light-yellow);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 22px;
-}
-
-.floating-card strong {
-    font-size: 14px;
-}
-
-.floating-card p {
-    color: var(--text);
-    font-size: 12px;
+    display: none;
 }
 
 /* =========================================
@@ -516,9 +459,7 @@ body {
     border-radius: 20px;
     overflow: hidden;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
-    transition:
-        transform 0.4s ease,
-        box-shadow 0.4s ease;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 
 .service-card:hover,
@@ -526,8 +467,6 @@ body {
     transform: translateY(-10px);
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
 }
-
-/* Card Images */
 
 .card-image,
 .doctor-image {
@@ -546,15 +485,13 @@ body {
 
 .doctor-image img {
     height: 330px;
-    object-fit: fill;
+    object-fit: cover;
     transition: transform 0.5s ease;
 }
 
 .doctor-card:hover .doctor-image img {
     transform: scale(1.05);
 }
-
-/* Card Content */
 
 .card-content,
 .doctor-content {
@@ -599,8 +536,6 @@ body {
     font-weight: 600;
     font-size: 14px;
 }
-
-/* Center Button */
 
 .center-button {
     text-align: center;
@@ -765,24 +700,14 @@ body {
    ANIMATIONS
 ========================================= */
 
-/* Hero animation */
-
-.hero-content {
-    animation: fadeUp 0.9s ease forwards;
-}
-
 .hero-image {
     animation: slideFromRight 1s ease forwards;
 }
 
-/* Cards */
-
 .reveal-card {
     opacity: 1;
     transform: translateX(0);
-    transition:
-        opacity 0.7s ease,
-        transform 0.7s ease;
+    transition: opacity 0.7s ease, transform 0.7s ease;
 }
 
 .reveal-card.reveal {
@@ -795,14 +720,11 @@ body {
     transform: translateX(0);
 }
 
-/* Keyframes */
-
 @keyframes fadeUp {
     from {
         opacity: 0;
         transform: translateY(40px);
     }
-
     to {
         opacity: 1;
         transform: translateY(0);
@@ -814,7 +736,6 @@ body {
         opacity: 0;
         transform: translateX(80px);
     }
-
     to {
         opacity: 1;
         transform: translateX(0);
@@ -822,158 +743,14 @@ body {
 }
 
 @keyframes floating {
-    0%,
-    100% {
+    0%, 100% {
         transform: translateY(0);
     }
-
     50% {
         transform: translateY(-12px);
     }
 }
 
-/* =========================================
-   RESPONSIVE
-========================================= */
-
-@media (max-width: 1000px) {
-
-    .nav-links,
-    .nav-button {
-        display: none;
-    }
-
-    .menu-btn {
-        display: block;
-    }
-
-    .mobile-menu {
-        width: 100%;
-        background: white;
-        padding: 20px 5%;
-        border-top: 1px solid #eee;
-    }
-
-    .mobile-menu a {
-        display: block;
-        padding: 12px 0;
-        border-bottom: 1px solid #eee;
-    }
-
-    .mobile-menu.show {
-        display: block;
-    }
-
-    .mobile-whatsapp {
-        background: var(--primary);
-        color: white;
-        text-align: center;
-        border-radius: 25px;
-        margin-top: 10px;
-    }
-
-    .hero-container,
-    .intro-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .hero {
-        padding-top: 120px;
-    }
-
-    .hero h1 {
-        font-size: 45px;
-    }
-
-    .hero-image {
-        max-width: 700px;
-        margin: auto;
-    }
-
-    .highlight-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .card-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .footer-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 650px) {
-
-    .section {
-        padding: 65px 0;
-    }
-
-    .section-heading h2 {
-        font-size: 30px;
-    }
-
-    .hero h1 {
-        font-size: 38px;
-    }
-
-    .hero-description {
-        font-size: 15px;
-    }
-
-    .hero-stats {
-        gap: 20px;
-    }
-
-    .hero-stats h3 {
-        font-size: 22px;
-    }
-
-    .hero-image img {
-        height: 350px;
-    }
-
-    .floating-card {
-        left: 10px;
-        bottom: -20px;
-    }
-
-    .intro-content h2 {
-        font-size: 30px;
-    }
-
-    .highlight-grid,
-    .card-grid,
-    .gallery-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .gallery-grid img {
-        height: 280px;
-    }
-
-    .footer-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .cta h2 {
-        font-size: 30px;
-    }
-}
-
-/* Accessibility */
-
-@media (prefers-reduced-motion: reduce) {
-
-    *,
-    *::before,
-    *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
-    }
-}
 /* =========================================
    SERVICES PAGE
 ========================================= */
@@ -981,24 +758,15 @@ body {
 .service-page-hero {
     padding-top: 150px;
     padding-bottom: 80px;
-    background: linear-gradient(
-        135deg,
-        #fff8e1,
-        #ffffff,
-        #fff8e1
-    );
+    background: linear-gradient(135deg, #fff8e1, #fff, #fff8e1);
     text-align: center;
 }
-
-/* Services container */
 
 .service-page-grid {
     display: flex;
     flex-direction: column;
     gap: 50px;
 }
-
-/* Full service card */
 
 .full-service-card {
     display: grid;
@@ -1008,9 +776,7 @@ body {
     border-radius: 25px;
     overflow: hidden;
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
-    transition:
-        transform 0.4s ease,
-        box-shadow 0.4s ease;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 
 .full-service-card:hover {
@@ -1018,18 +784,13 @@ body {
     box-shadow: 0 20px 45px rgba(0, 0, 0, 0.12);
 }
 
-/* Alternate cards */
-
 .full-service-card.reverse {
     direction: rtl;
 }
 
-.full-service-card.reverse
-.full-service-content {
+.full-service-card.reverse .full-service-content {
     direction: ltr;
 }
-
-/* Service image */
 
 .full-service-image {
     overflow: hidden;
@@ -1043,12 +804,9 @@ body {
     transition: transform 0.6s ease;
 }
 
-.full-service-card:hover
-.full-service-image img {
+.full-service-card:hover .full-service-image img {
     transform: scale(1.06);
 }
-
-/* Service content */
 
 .full-service-content {
     padding: 45px;
@@ -1088,8 +846,6 @@ body {
     margin-bottom: 20px;
 }
 
-/* Service list */
-
 .full-service-content ul {
     list-style: none;
     display: grid;
@@ -1101,8 +857,6 @@ body {
     color: #555;
     font-size: 14px;
 }
-
-/* Service button */
 
 .service-contact-btn {
     display: inline-block;
@@ -1119,67 +873,14 @@ body {
     transform: translateX(5px);
 }
 
-/* =========================================
-   SERVICES RESPONSIVE
-========================================= */
-
-@media (max-width: 850px) {
-
-    .full-service-card,
-    .full-service-card.reverse {
-        grid-template-columns: 1fr;
-        direction: ltr;
-    }
-
-    .full-service-image img {
-        height: 350px;
-        min-height: auto;
-    }
-
-    .full-service-content {
-        padding: 30px;
-    }
-}
-
-@media (max-width: 600px) {
-
-    .service-page-hero {
-        padding-top: 120px;
-        padding-bottom: 60px;
-    }
-
-    .full-service-content {
-        padding: 25px;
-    }
-
-    .full-service-content h2 {
-        font-size: 27px;
-    }
-
-    .full-service-image img {
-        height: 280px;
-    }
-}
-
 /* ==========================================
-   SMILE CARE DENTAL CLINIC
-   ADDITIONAL PAGES STYLESHEET
-   Theme: Yellow, White and Gold
-========================================== */
-
-/* ==========================================
-   COMMON PAGE HERO
+   COMMON INNER PAGE HERO
 ========================================== */
 
 .inner-hero {
     padding: 155px 0 85px;
     text-align: center;
-    background: linear-gradient(
-        135deg,
-        #fff8e1,
-        #ffffff,
-        #fff8e1
-    );
+    background: linear-gradient(135deg, #fff8e1, #fff, #fff8e1);
 }
 
 .inner-hero h1 {
@@ -1212,7 +913,7 @@ body {
     display: grid;
     grid-template-columns: 38% 62%;
     align-items: stretch;
-    background: #ffffff;
+    background: #fff;
     border: 1px solid #eee5d2;
     border-radius: 22px;
     overflow: hidden;
@@ -1227,8 +928,6 @@ body {
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
 }
 
-/* Doctor Photo */
-
 .profile-image {
     min-height: 450px;
     overflow: hidden;
@@ -1241,15 +940,12 @@ body {
     min-height: 450px;
     object-fit: cover;
     object-position: center top;
-    display: block;
     transition: transform 0.5s ease;
 }
 
 .doctor-profile-card:hover .profile-image img {
     transform: scale(1.04);
 }
-
-/* Doctor Information */
 
 .profile-details {
     padding: 45px 50px;
@@ -1306,8 +1002,6 @@ body {
     margin-bottom: 12px;
 }
 
-/* Doctor Specialities */
-
 .doctor-specialities {
     list-style: none;
     padding: 0;
@@ -1331,64 +1025,7 @@ body {
 }
 
 /* ==========================================
-   DOCTOR RESPONSIVE DESIGN
-========================================== */
-
-@media (max-width: 900px) {
-
-    .doctor-profile-card {
-        grid-template-columns: 40% 60%;
-    }
-
-    .profile-details {
-        padding: 30px;
-    }
-
-    .profile-details h2 {
-        font-size: 27px;
-    }
-
-    .profile-image,
-    .profile-image img {
-        min-height: 400px;
-    }
-}
-
-@media (max-width: 650px) {
-
-    .doctor-profile-card {
-        grid-template-columns: 1fr;
-    }
-
-    .profile-image {
-        min-height: 0;
-        height: 350px;
-    }
-
-    .profile-image img {
-        min-height: 0;
-        height: 350px;
-    }
-
-    .profile-details {
-        padding: 28px 23px;
-    }
-
-    .profile-details h2 {
-        font-size: 25px;
-    }
-
-    .profile-details h3 {
-        font-size: 17px;
-    }
-
-    .profile-details > p:not(.doctor-qualification) {
-        font-size: 14px;
-    }
-}
-
-/* ==========================================
-   DOCTOR PAGE NOTE SECTION
+   TEAM NOTE
 ========================================== */
 
 .team-note {
@@ -1465,8 +1102,6 @@ body {
     margin-top: 10px;
 }
 
-/* About Values */
-
 .about-values {
     background: #fffdf7;
 }
@@ -1479,7 +1114,7 @@ body {
 
 .value-card {
     padding: 35px 28px;
-    background: #ffffff;
+    background: white;
     border: 1px solid var(--border);
     border-radius: 20px;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.045);
@@ -1505,8 +1140,6 @@ body {
     font-size: 14px;
     line-height: 1.7;
 }
-
-/* About Visit Section */
 
 .about-visit {
     display: flex;
@@ -1544,8 +1177,6 @@ body {
     align-items: start;
 }
 
-/* FAQ Side Panel */
-
 .faq-aside {
     background: var(--light-yellow);
     padding: 35px;
@@ -1572,8 +1203,6 @@ body {
     margin-top: 20px;
 }
 
-/* FAQ Questions */
-
 .faq-list {
     display: grid;
     gap: 14px;
@@ -1582,7 +1211,7 @@ body {
 .faq-item {
     border: 1px solid var(--border);
     border-radius: 15px;
-    background: #ffffff;
+    background: white;
     overflow: hidden;
     box-shadow: 0 5px 18px rgba(0, 0, 0, 0.035);
 }
@@ -1648,15 +1277,12 @@ body {
     margin: 12px 0 18px;
 }
 
-/* Contact Details */
-
 .contact-line {
     display: flex;
     gap: 16px;
     align-items: center;
     padding: 17px 0;
     border-bottom: 1px solid #eee7d7;
-    text-decoration: none;
 }
 
 .contact-line > span {
@@ -1684,8 +1310,6 @@ body {
     margin-top: 3px;
 }
 
-/* Contact Hours */
-
 .contact-hours {
     margin-top: 24px;
     padding: 20px;
@@ -1703,16 +1327,10 @@ body {
     line-height: 1.7;
 }
 
-/* Contact Right Panel */
-
 .contact-panel {
     padding: 42px;
     border-radius: 25px;
-    background: linear-gradient(
-        145deg,
-        #fff8e1,
-        #ffffff
-    );
+    background: linear-gradient(145deg, #fff8e1, #fff);
     border: 1px solid var(--border);
     display: flex;
     flex-direction: column;
@@ -1725,13 +1343,12 @@ body {
     height: 65px;
     display: grid;
     place-items: center;
-    background: #ffffff;
+    background: white;
     border-radius: 50%;
     font-size: 32px;
     margin-bottom: 20px;
     box-shadow: var(--shadow);
 }
-/* Contact Panel Content */
 
 .contact-panel h2 {
     font-size: 34px;
@@ -1777,13 +1394,7 @@ body {
 .map-art {
     min-height: 190px;
     border-radius: 20px;
-    background: repeating-linear-gradient(
-        45deg,
-        #fff8e1,
-        #fff8e1 14px,
-        #fffdf4 14px,
-        #fffdf4 28px
-    );
+    background: repeating-linear-gradient(45deg, #fff8e1, #fff8e1 14px, #fffdf4 14px, #fffdf4 28px);
     border: 1px solid var(--border);
     display: flex;
     flex-direction: column;
@@ -1798,15 +1409,100 @@ body {
     font-weight: 700;
 }
 
-/* ==========================================
-   TABLET RESPONSIVE DESIGN
-========================================== */
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
 
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
 
-    .team-grid,
-    .value-grid {
+    .nav-links,
+    .nav-button {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .mobile-menu {
+        width: 100%;
+        background: white;
+        padding: 20px 5%;
+        border-top: 1px solid #eee;
+    }
+
+    .mobile-menu a {
+        display: block;
+        padding: 12px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    .mobile-menu.show {
+        display: block;
+    }
+
+    .mobile-whatsapp {
+        background: var(--primary);
+        color: white;
+        text-align: center;
+        border-radius: 25px;
+        margin-top: 10px;
+    }
+
+    .hero-container {
+        width: 90%;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .intro-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .highlight-grid {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .full-service-card,
+    .full-service-card.reverse {
+        grid-template-columns: 1fr;
+        direction: ltr;
+    }
+
+    .full-service-image img {
+        height: 350px;
+        min-height: auto;
+    }
+
+    .full-service-content {
+        padding: 30px;
+    }
+
+    .doctor-profile-card {
+        grid-template-columns: 40% 60%;
+    }
+
+    .profile-details {
+        padding: 30px;
+    }
+
+    .profile-details h2 {
+        font-size: 27px;
+    }
+
+    .profile-image,
+    .profile-image img {
+        min-height: 400px;
     }
 
     .about-intro,
@@ -1828,15 +1524,120 @@ body {
     .contact-panel {
         padding: 35px;
     }
+
+    .value-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
-/* ==========================================
-   MOBILE RESPONSIVE DESIGN
-========================================== */
+/* =========================================
+   MOBILE
+========================================= */
 
 @media (max-width: 650px) {
 
-    /* Page Hero */
+    body {
+        padding: 5px;
+        border-width: 1px;
+    }
+
+    .navbar {
+        top: 5px;
+        left: 5px;
+        width: calc(100% - 10px);
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    /* Full-screen Hero Mobile */
+
+    .hero {
+        min-height: calc(100svh - 10px);
+        padding: 125px 0 65px;
+
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-stats {
+        gap: 20px;
+    }
+
+    .hero-stats h3 {
+        font-size: 22px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        padding: 11px 18px;
+        font-size: 14px;
+    }
+
+    /* Introduction */
+
+    .intro-content h2 {
+        font-size: 30px;
+    }
+
+    /* Cards */
+
+    .highlight-grid,
+    .card-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 280px;
+    }
+
+    /* Footer */
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cta h2 {
+        font-size: 30px;
+    }
+
+    /* Services */
+
+    .service-page-hero {
+        padding-top: 120px;
+        padding-bottom: 60px;
+    }
+
+    .full-service-content {
+        padding: 25px;
+    }
+
+    .full-service-content h2 {
+        font-size: 27px;
+    }
+
+    .full-service-image img {
+        height: 280px;
+    }
+
+    /* Inner Hero */
 
     .inner-hero {
         padding: 125px 0 60px;
@@ -1846,17 +1647,13 @@ body {
         font-size: 36px;
     }
 
-    /* Doctor Cards */
+    /* Doctors */
 
     .doctor-profile-card {
         grid-template-columns: 1fr;
     }
 
-    .profile-image {
-        min-height: 0;
-        height: 350px;
-    }
-
+    .profile-image,
     .profile-image img {
         min-height: 0;
         height: 350px;
@@ -1878,7 +1675,7 @@ body {
         font-size: 14px;
     }
 
-    /* About Page */
+    /* About */
 
     .about-intro {
         gap: 30px;
@@ -1892,13 +1689,9 @@ body {
         height: 300px;
     }
 
-    /* Values */
-
     .value-grid {
         grid-template-columns: 1fr;
     }
-
-    /* About Visit */
 
     .about-visit {
         padding: 25px;
@@ -1914,7 +1707,7 @@ body {
         margin-top: 20px;
     }
 
-    /* Note Section */
+    /* Note */
 
     .note-grid h2 {
         font-size: 29px;
@@ -1959,50 +1752,26 @@ body {
     }
 }
 
-/* ==========================================
-   END OF ADDITIONAL PAGES CSS
-========================================== */
-
-
 /* =========================================
-   WEBSITE OUTER MARGIN AND GOLD BORDER
+   ACCESSIBILITY
 ========================================= */
 
-html {
-    background-color: #f5f1e7;
-}
+@media (prefers-reduced-motion: reduce) {
 
-body {
-    margin: 0;
-    padding: 12px;
-    border: 2px solid #d4a017;
-    background-color: #ffffff;
-    min-height: 100vh;
-    overflow-x: hidden;
-}
-
-.navbar {
-    top: 12px;
-    left: 12px;
-    width: calc(100% - 24px);
-}
-
-img {
-    max-width: 100%;
-}
-
-/* Mobile Border */
-
-@media (max-width: 650px) {
-
-    body {
-        padding: 5px;
-        border-width: 1px;
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
     }
+}
 
-    .navbar {
-        top: 5px;
-        left: 5px;
-        width: calc(100% - 10px);
+/* Centre the 7th service card in the last row */
+
+@media (min-width: 1001px) {
+    .services .card-grid .service-card:last-child {
+        grid-column: 2;
     }
 }
