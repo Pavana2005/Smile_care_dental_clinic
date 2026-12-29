@@ -1775,3 +1775,175 @@ a {
         grid-column: 2;
     }
 }
+
+/* =========================================
+   FIX MOBILE SIDEWAYS SCROLLING
+========================================= */
+
+/* Prevent horizontal overflow on the entire page */
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+/* Keep all elements within their parent */
+* {
+    box-sizing: border-box;
+}
+
+/* Prevent images from exceeding screen width */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Prevent grid items from expanding their columns */
+.container,
+.hero-container,
+.intro-grid,
+.card-grid,
+.highlight-grid,
+.gallery-grid,
+.footer-grid {
+    min-width: 0;
+    max-width: 100%;
+}
+
+/* Allow long text to wrap instead of causing overflow */
+h1,
+h2,
+h3,
+p,
+a,
+span {
+    overflow-wrap: break-word;
+}
+
+/* =========================================
+   MOBILE WIDTH FIX
+========================================= */
+
+@media (max-width: 650px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;
+    }
+
+    body {
+        padding: 5px;
+        margin: 0;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .navbar {
+        left: 5px;
+        right: 5px;
+        width: auto;
+        max-width: none;
+    }
+
+    .hero {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-container {
+        width: 90%;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-stats {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero-stats > div {
+        min-width: 0;
+    }
+
+    .hero-buttons {
+        max-width: 100%;
+    }
+
+    .hero-buttons a {
+        max-width: 100%;
+    }
+
+    .card-grid,
+    .highlight-grid,
+    .gallery-grid {
+        width: 100%;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .service-card,
+    .doctor-card,
+    .highlight-card {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .card-content,
+    .doctor-content {
+        min-width: 0;
+    }
+
+    .footer-grid {
+        width: 90%;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .mobile-menu {
+        max-width: 100%;
+    }
+
+}
+
+/* =========================================
+   CENTRE LAST SERVICE CARD
+========================================= */
+
+/* Desktop: 3 columns, seventh card in the middle */
+@media (min-width: 1001px) {
+
+    .services .card-grid .service-card:last-child {
+        grid-column: 2;
+    }
+
+}
+
+/* Tablet: 2 columns, seventh card centred */
+@media (min-width: 651px) and (max-width: 1000px) {
+
+    .services .card-grid .service-card:last-child {
+        grid-column: 1 / -1;
+        width: calc((100% - 30px) / 2);
+        justify-self: center;
+    }
+
+}
+
+/* Mobile: one card per row */
+@media (max-width: 650px) {
+
+    .services .card-grid .service-card:last-child {
+        grid-column: auto;
+        width: 100%;
+    }
+
+}
