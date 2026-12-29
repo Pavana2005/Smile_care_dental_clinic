@@ -2080,3 +2080,258 @@ body {
         padding-right: 5px;
     }
 }
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 5px;
+        border-width: 1px;
+    }
+
+    .navbar {
+        top: 5px;
+        left: 5px;
+        width: calc(100% - 10px);
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    /* HOME PAGE HERO - MOBILE IMAGE FIX */
+
+    .hero {
+        display: flex;
+        position: relative;
+        width: 100%;
+        max-width: 100%;
+        min-height: 85vh;
+        min-height: 85svh;
+        padding: 125px 0 65px;
+        align-items: center;
+
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(0, 0, 0, 0.55) 0%,
+                rgba(0, 0, 0, 0.20) 100%
+            ),
+            url("../images/hero.png");
+
+        background-size: cover;
+        background-position: 65% center;
+        background-repeat: no-repeat;
+        background-attachment: scroll;
+
+        opacity: 1;
+    }
+
+    .hero-container {
+        width: 90%;
+        max-width: 100%;
+        margin: auto;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-stats {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero-stats h3 {
+        font-size: 22px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+        max-width: 100%;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        padding: 11px 18px;
+        font-size: 14px;
+    }
+
+    /* Introduction */
+
+    .intro-content h2 {
+        font-size: 30px;
+    }
+
+    /* Cards */
+
+    .highlight-grid,
+    .card-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 280px;
+    }
+
+    /* Footer */
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cta h2 {
+        font-size: 30px;
+    }
+
+    /* Services */
+
+    .service-page-hero {
+        padding-top: 120px;
+        padding-bottom: 60px;
+    }
+
+    .full-service-content {
+        padding: 25px;
+    }
+
+    .full-service-content h2 {
+        font-size: 27px;
+    }
+
+    .full-service-image img {
+        height: 280px;
+    }
+
+    /* Inner Hero */
+
+    .inner-hero {
+        padding: 125px 0 60px;
+    }
+
+    .inner-hero h1 {
+        font-size: 36px;
+    }
+
+    /* Doctors */
+
+    .doctor-profile-card {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-image,
+    .profile-image img {
+        min-height: 0;
+        height: 350px;
+    }
+
+    .profile-details {
+        padding: 28px 23px;
+    }
+
+    .profile-details h2 {
+        font-size: 25px;
+    }
+
+    .profile-details h3 {
+        font-size: 17px;
+    }
+
+    .profile-details>p:not(.doctor-qualification) {
+        font-size: 14px;
+    }
+
+    /* About */
+
+    .about-intro {
+        gap: 30px;
+    }
+
+    .about-copy h2 {
+        font-size: 29px;
+    }
+
+    .about-photo img {
+        height: 300px;
+    }
+
+    .value-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-visit {
+        padding: 25px;
+        display: block;
+    }
+
+    .about-visit h2 {
+        font-size: 29px;
+    }
+
+    .about-visit .primary-btn {
+        display: inline-block;
+        margin-top: 20px;
+    }
+
+    /* Note */
+
+    .note-grid h2 {
+        font-size: 29px;
+    }
+
+    .note-art {
+        min-height: 200px;
+        font-size: 75px;
+    }
+
+    /* FAQ */
+
+    .faq-aside h2 {
+        font-size: 29px;
+    }
+
+    .faq-item summary {
+        padding: 17px;
+        font-size: 14px;
+    }
+
+    .faq-answer {
+        padding: 0 17px 17px;
+    }
+
+    /* Contact */
+
+    .contact-info h2 {
+        font-size: 29px;
+    }
+
+    .contact-panel {
+        padding: 28px;
+    }
+
+    .contact-panel h2 {
+        font-size: 28px;
+    }
+
+    .map-placeholder h2 {
+        font-size: 27px;
+    }
+
+}
