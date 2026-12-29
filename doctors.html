@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,100 +13,100 @@
 
 <body>
 
-<!-- NAVBAR -->
-<header class="navbar">
-    <nav class="nav-container">
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <nav class="nav-container">
 
-        <a href="index.html" class="logo">
-            <div class="logo-icon">
-                <img src="images/Logo_clinic.png" alt="Smile Care Logo">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <img src="images/Logo_clinic.png" alt="Smile Care Logo">
+                </div>
+                <div class="clinic-logo">
+                    <h2>Dr Sreekala's</h2>
+                    <span>Smile Care</span>
+                    <h4>Dental Clinic</h4>
+                </div>
+            </a>
+
+            <div class="nav-links">
+
+                <a href="index.html">Home</a>
+
+                <div class="dropdown">
+                    <a href="services.html">Services ▾</a>
+                    <div class="dropdown-menu">
+                        <a href="services.html#implants">Implants and Fixed Prosthesis</a>
+                        <a href="services.html#denture">Complete and Partial Denture</a>
+                        <a href="services.html#root-canal">Root Canal Treatments</a>
+                        <a href="services.html#filling">Fillings and Extractions</a>
+                        <a href="services.html#Biomimetics">Biomimetics</a>
+                        <a href="services.html#Orthodontics">Orthodontics</a>
+                        <a href="services.html#illusion">Illusion Aligners</a>
+                    </div>
+                </div>
+
+                <!-- DOCTORS DROPDOWN -->
+                <div class="dropdown">
+                    <a href="doctors.html" class="active">Doctors ▾</a>
+
+                    <div class="dropdown-menu">
+                        <a href="doctors.html#sreekala">Doctor 1 - Dr. Sreekala</a>
+                        <a href="doctors.html#doctor2">Doctor 2 - Dr. Ajeesha</a>
+                        <a href="doctors.html#doctor3">Doctor 3 - Dr. Aparna Punathil</a>
+                    </div>
+                </div>
+
+                <a href="about.html">About Us</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact Us</a>
+
             </div>
-            <div class="clinic-logo">
-    <h2>Dr Sreekala's</h2>
-    <span>Smile Care</span>
-    <h4>Dental Clinic</h4>
-</div>
-        </a>
 
-        <div class="nav-links">
+            <a href="tel:+919876543210">
+                Call Now
+            </a>
 
+            <button id="menuBtn" class="menu-btn">☰</button>
+
+        </nav>
+
+        <div id="mobileMenu" class="mobile-menu">
             <a href="index.html">Home</a>
-
-            <div class="dropdown">
-                <a href="services.html">Services ▾</a>
-                <div class="dropdown-menu">
-                    <a href="services.html#implants">Implants and Fixed Prosthesis</a>
-                    <a href="services.html#denture">Complete and Partial Denture</a>
-                    <a href="services.html#root-canal">Root Canal Treatments</a>
-                    <a href="services.html#filling">Fillings and Extractions</a>
-                    <a href="services.html#Biomimetics">Biomimetics</a>
-                    <a href="services.html#Orthodontics">Orthodontics</a>
-                    <a href="services.html#illusion">Illusion Aligners</a>
-                </div>
-            </div>
-
-            <!-- DOCTORS DROPDOWN -->
-            <div class="dropdown">
-                <a href="doctors.html" class="active">Doctors ▾</a>
-
-                <div class="dropdown-menu">
-                    <a href="doctors.html#sreekala">Doctor 1 - Dr. Sreekala</a>
-                    <a href="doctors.html#doctor2">Doctor 2 - Dr. Ajeesha</a>
-                    <a href="doctors.html#doctor3">Doctor 3 - Dr. Aparna Punathil</a>
-                </div>
-            </div>
-
+            <a href="services.html">Services</a>
+            <a href="doctors.html#sreekala">Doctor 1 - Dr. Sreekala</a>
+            <a href="doctors.html#doctor2">Doctor 2 - Dr. Ajeesha</a>
+            <a href="doctors.html#doctor3">Doctor 3 - Dr. Aparna</a>
             <a href="about.html">About Us</a>
             <a href="faq.html">FAQ</a>
             <a href="contact.html">Contact Us</a>
+        </div>
+    </header>
+
+
+    <!-- PAGE HEADING -->
+    <section class="inner-hero">
+        <div class="container">
+
+            <p class="breadcrumb">Home › Doctors</p>
+
+            <h1>Meet Our <span>Dental Specialists</span></h1>
+
+            <p>
+                Meet our dedicated dental professionals who are
+                committed to providing personalized dental care
+                and creating healthy, confident smiles.
+            </p>
 
         </div>
-
-        <a href="https://wa.me/919876543210" class="nav-button">
-            WhatsApp
-        </a>
-
-        <button id="menuBtn" class="menu-btn">☰</button>
-
-    </nav>
-
-    <div id="mobileMenu" class="mobile-menu">
-        <a href="index.html">Home</a>
-        <a href="services.html">Services</a>
-        <a href="doctors.html#sreekala">Doctor 1 - Dr. Sreekala</a>
-        <a href="doctors.html#doctor2">Doctor 2 - Dr. Ajeesha</a>
-        <a href="doctors.html#doctor3">Doctor 3 - Dr. Aparna</a>
-        <a href="about.html">About Us</a>
-        <a href="faq.html">FAQ</a>
-        <a href="contact.html">Contact Us</a>
-    </div>
-</header>
+    </section>
 
 
-<!-- PAGE HEADING -->
-<section class="inner-hero">
-    <div class="container">
+    <!-- DOCTOR PROFILES -->
+    <section class="section doctors-profile-section">
 
-        <p class="breadcrumb">Home › Doctors</p>
+        <div class="container">
 
-        <h1>Meet Our <span>Dental Specialists</span></h1>
-
-        <p>
-            Meet our dedicated dental professionals who are
-            committed to providing personalized dental care
-            and creating healthy, confident smiles.
-        </p>
-
-    </div>
-</section>
-
-
-<!-- DOCTOR PROFILES -->
-<section class="section doctors-profile-section">
-
-    <div class="container">
-
-        <!-- <div class="section-heading">
+            <!-- <div class="section-heading">
             <p class="breadcrumb">OUR PROFESSIONAL TEAM</p>
             <h2>Meet the People Behind Your Smile</h2>
             <p>
@@ -116,239 +116,229 @@
         </div> -->
 
 
-        <!-- DOCTOR 1 -->
-        <div class="doctor-profile-card" id="sreekala">
+            <!-- DOCTOR 1 -->
+            <div class="doctor-profile-card" id="sreekala">
 
-            <div class="profile-image">
-                <img src="images/Dr_Sreekala.jpeg"
-                     alt="Dr. Sreekala">
-            </div>
+                <div class="profile-image">
+                    <img src="images/Dr_Sreekala.jpeg" alt="Dr. Sreekala">
+                </div>
 
-            <div class="profile-details">
+                <div class="profile-details">
 
-                <span class="doctor-label">DOCTOR 01</span>
+                    <span class="doctor-label">DOCTOR 01</span>
 
-                <h2>Dr. Sreekala</h2>
+                    <h2>Dr. Sreekala</h2>
 
-                <p class="doctor-qualification">
-                    BDS
-                </p>
+                    <p class="doctor-qualification">
+                        BDS
+                    </p>
 
-                <div class="profile-divider"></div>
+                    <div class="profile-divider"></div>
 
-                <h3>About the Doctor</h3>
+                    <h3>About the Doctor</h3>
 
-                <p>
-                    Dr. Sreekala is dedicated to providing
-                    comfortable and personalized dental care.
-                    She focuses on understanding patients'
-                    concerns and helping them maintain healthy
-                    teeth and confident smiles.
-                </p>
+                    <p>
+                        Dr. Sreekala is dedicated to providing
+                        comfortable and personalized dental care.
+                        She focuses on understanding patients'
+                        concerns and helping them maintain healthy
+                        teeth and confident smiles.
+                    </p>
 
-                <h3>Areas of Care</h3>
+                    <h3>Areas of Care</h3>
 
-                <ul class="doctor-specialities">
-                    <li>General Dental Care</li>
-                    <li>Preventive Dental Care</li>
-                    <li>Patient Consultation</li>
-                    <li>Personalized Treatment Planning</li>
-                </ul>
+                    <ul class="doctor-specialities">
+                        <li>General Dental Care</li>
+                        <li>Preventive Dental Care</li>
+                        <li>Patient Consultation</li>
+                        <li>Personalized Treatment Planning</li>
+                    </ul>
 
-                <a href="https://wa.me/919876543210"
-                   class="primary-btn">
-                    Book an Appointment →
-                </a>
+                    <a href="tel:+919876543210">
+                        Book an Appointment→
+                    </a>
 
-            </div>
-        </div>
-
-
-        <!-- DOCTOR 2 -->
-        <div class="doctor-profile-card reverse-card" id="doctor2">
-
-            <div class="profile-image">
-                <img src="images/Dr_Ajeesha.jpeg"
-                     alt="Dr. Ajeesha">
-            </div>
-
-            <div class="profile-details">
-
-                <span class="doctor-label">DOCTOR 02</span>
-
-                <h2>Dr. Ajeesha</h2>
-
-                <p class="doctor-qualification">
-                    BDS, MDS
-                </p>
-
-                <div class="profile-divider"></div>
-
-                <h3>About the Doctor</h3>
-
-                <p>
-                    Dr. Ajeesha is experienced in providing
-                    modern dental treatments with a patient-focused
-                    approach. She aims to deliver appropriate
-                    dental care while ensuring patient comfort.
-                </p>
-
-                <h3>Areas of Care</h3>
-
-                <ul class="doctor-specialities">
-                    <li>Specialized Dental Care</li>
-                    <li>Modern Dental Treatments</li>
-                    <li>Patient Consultation</li>
-                    <li>Dental Treatment Planning</li>
-                </ul>
-
-                <a href="https://wa.me/919876543210"
-                   class="primary-btn">
-                    Book an Appointment →
-                </a>
-
-            </div>
-        </div>
-
-
-        <!-- DOCTOR 3 -->
-        <div class="doctor-profile-card" id="doctor3">
-
-            <div class="profile-image">
-                <img src="images/Dr_Aparna.jpeg"
-                     alt="Dr. Aparna Punathil">
-            </div>
-
-            <div class="profile-details">
-
-                <span class="doctor-label">DOCTOR 03</span>
-
-                <h2>Dr. Aparna Punathil</h2>
-
-                <p class="doctor-qualification">
-                    BDS
-                </p>
-
-                <div class="profile-divider"></div>
-
-                <h3>About the Doctor</h3>
-
-                <p>
-                    Dr. Aparna Punathil is passionate about
-                    creating healthy smiles through gentle
-                    and effective dental care. She focuses
-                    on providing a comfortable experience
-                    for patients.
-                </p>
-
-                <h3>Areas of Care</h3>
-
-                <ul class="doctor-specialities">
-                    <li>General Dental Care</li>
-                    <li>Preventive Dental Care</li>
-                    <li>Dental Consultation</li>
-                    <li>Patient Care</li>
-                </ul>
-
-                <a href="https://wa.me/919876543210"
-                   class="primary-btn">
-                    Book an Appointment →
-                </a>
-
-            </div>
-        </div>
-
-    </div>
-</section>
-
-
-<!-- CTA -->
-<section class="cta">
-
-    <div class="container">
-
-        <p>SMILE CARE DENTAL CLINIC</p>
-
-        <h2>Ready to Take Care of Your Smile?</h2>
-
-        <p>
-            Get in touch with our team and take the next step
-            toward a healthier smile.
-        </p>
-
-        <div class="cta-buttons">
-
-            <a href="https://wa.me/919876543210"
-               class="cta-white-btn">
-                WhatsApp Us
-            </a>
-
-            <a href="tel:+919876543210"
-               class="cta-outline-btn">
-                Call Now
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- FOOTER -->
-<footer class="footer">
-
-    <div class="container footer-grid">
-
-        <div>
-            <div class="footer-logo">
-                <div class="logo-icon">🦷</div>
-                <div>
-                    <h3>Smile Care</h3>
-                    <span>Dental Clinic</span>
                 </div>
             </div>
 
+
+            <!-- DOCTOR 2 -->
+            <div class="doctor-profile-card reverse-card" id="doctor2">
+
+                <div class="profile-image">
+                    <img src="images/Dr_Ajeesha.jpeg" alt="Dr. Ajeesha">
+                </div>
+
+                <div class="profile-details">
+
+                    <span class="doctor-label">DOCTOR 02</span>
+
+                    <h2>Dr. Ajeesha</h2>
+
+                    <p class="doctor-qualification">
+                        BDS, MDS
+                    </p>
+
+                    <div class="profile-divider"></div>
+
+                    <h3>About the Doctor</h3>
+
+                    <p>
+                        Dr. Ajeesha is experienced in providing
+                        modern dental treatments with a patient-focused
+                        approach. She aims to deliver appropriate
+                        dental care while ensuring patient comfort.
+                    </p>
+
+                    <h3>Areas of Care</h3>
+
+                    <ul class="doctor-specialities">
+                        <li>Specialized Dental Care</li>
+                        <li>Modern Dental Treatments</li>
+                        <li>Patient Consultation</li>
+                        <li>Dental Treatment Planning</li>
+                    </ul>
+
+                    <a href="tel:+919876543210">
+                        Book an Appointment→
+                    </a>
+
+                </div>
+            </div>
+
+
+            <!-- DOCTOR 3 -->
+            <div class="doctor-profile-card" id="doctor3">
+
+                <div class="profile-image">
+                    <img src="images/Dr_Aparna.jpeg" alt="Dr. Aparna Punathil">
+                </div>
+
+                <div class="profile-details">
+
+                    <span class="doctor-label">DOCTOR 03</span>
+
+                    <h2>Dr. Aparna Punathil</h2>
+
+                    <p class="doctor-qualification">
+                        BDS
+                    </p>
+
+                    <div class="profile-divider"></div>
+
+                    <h3>About the Doctor</h3>
+
+                    <p>
+                        Dr. Aparna Punathil is passionate about
+                        creating healthy smiles through gentle
+                        and effective dental care. She focuses
+                        on providing a comfortable experience
+                        for patients.
+                    </p>
+
+                    <h3>Areas of Care</h3>
+
+                    <ul class="doctor-specialities">
+                        <li>General Dental Care</li>
+                        <li>Preventive Dental Care</li>
+                        <li>Dental Consultation</li>
+                        <li>Patient Care</li>
+                    </ul>
+
+                    <a href="tel:+919876543210">
+                        Book an Appointment→
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CTA -->
+    <section class="cta">
+
+        <div class="container">
+
+            <p>SMILE CARE DENTAL CLINIC</p>
+
+            <h2>Ready to Take Care of Your Smile?</h2>
+
             <p>
-                Dr. Sreekala's Smile Care Dental Clinic provides
-                professional and personalized dental care for
-                you and your family.
+                Get in touch with our team and take the next step
+                toward a healthier smile.
             </p>
+
+            <div class="cta-buttons">
+
+
+
+                <a href="tel:+919876543210" class="cta-outline-btn">
+                    Call Now
+                </a>
+
+            </div>
+
         </div>
 
-        <div>
-            <h3>Quick Links</h3>
-            <a href="index.html">Home</a>
-            <a href="services.html">Services</a>
-            <a href="doctors.html">Doctors</a>
-            <a href="about.html">About Us</a>
-            <a href="faq.html">FAQ</a>
-            <a href="contact.html">Contact Us</a>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+                <div class="footer-logo">
+                    <div class="logo-icon">🦷</div>
+                    <div>
+                        <h3>Smile Care</h3>
+                        <span>Dental Clinic</span>
+                    </div>
+                </div>
+
+                <p>
+                    Dr. Sreekala's Smile Care Dental Clinic provides
+                    professional and personalized dental care for
+                    you and your family.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="doctors.html">Doctors</a>
+                <a href="about.html">About Us</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+
+            <div>
+                <h3>Our Doctors</h3>
+                <a href="doctors.html#sreekala">Dr. Sreekala</a>
+                <a href="doctors.html#doctor2">Dr. Ajeesha</a>
+                <a href="doctors.html#doctor3">Dr. Aparna Punathil</a>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+                <p>📍 Clinic Address</p>
+                <p>📞 +91 98765 43210</p>
+            </div>
+
         </div>
 
-        <div>
-            <h3>Our Doctors</h3>
-            <a href="doctors.html#sreekala">Dr. Sreekala</a>
-            <a href="doctors.html#doctor2">Dr. Ajeesha</a>
-            <a href="doctors.html#doctor3">Dr. Aparna Punathil</a>
+        <div class="footer-bottom">
+            <p>© 2026 Smile Care Dental Clinic. All Rights Reserved.</p>
         </div>
 
-        <div>
-            <h3>Contact Us</h3>
-            <p>📍 Clinic Address</p>
-            <p>📞 +91 98765 43210</p>
-            <a href="https://wa.me/919876543210">WhatsApp Us</a>
-        </div>
+    </footer>
 
-    </div>
-
-    <div class="footer-bottom">
-        <p>© 2026 Smile Care Dental Clinic. All Rights Reserved.</p>
-    </div>
-
-</footer>
-
-<script src="script.js"></script>
+    <script src="script.js"></script>
 
 </body>
+
 </html>

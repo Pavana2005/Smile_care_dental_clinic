@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -17,105 +16,149 @@
 
 <body>
 
-<!-- ================= NAVBAR ================= -->
+    <!-- ================= NAVBAR ================= -->
 
-<header class="navbar">
+    <header class="navbar">
 
-    <nav class="nav-container">
+        <nav class="nav-container">
 
-        <!-- Logo -->
-        <a href="index.html" class="logo">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
 
-            <div class="logo-icon">
-                <img src="images/Logo_clinic.png" alt="logo">
+                <div class="logo-icon">
+                    <img src="images/Logo_clinic.png" alt="logo">
+                </div>
+
+                <div class="clinic-logo">
+                    <h2>Dr Sreekala's</h2>
+                    <span>Smile Care</span>
+                    <h4>Dental Clinic</h4>
+                </div>
+
+            </a>
+
+
+            <!-- Desktop Navigation -->
+            <div class="nav-links">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+
+                <!-- Services Dropdown -->
+                <div class="dropdown">
+
+                    <a href="services.html" class="active">
+                        Services ▾
+                    </a>
+
+                    <div class="dropdown-menu">
+
+                        <a href="#implants">
+                            Implants and Fixed Prosthesis
+                        </a>
+
+                        <a href="#denture">
+                            Complete and Partial Denture
+                        </a>
+
+                        <a href="#root-canal">
+                            Root Canal Treatments
+                        </a>
+
+                        <a href="#filling">
+                            Dental Filling Extractions and surgical removal of impacted teeth
+
+
+                            <a href="#Biomimetics">
+                                Biomimetics
+                            </a>
+
+                            <a href="#Orthodontics">
+                                Orthodontics with smile correction
+                            </a>
+
+
+
+                            <a href="#illusion">
+                                Illusion Aligners
+                            </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Doctors Dropdown -->
+                <div class="dropdown">
+
+                    <a href="doctors.html">
+                        Doctors ▾
+                    </a>
+
+                    <div class="dropdown-menu">
+
+                        <a href="doctors.html#sreekala">
+                            Dr. Sreekala
+                        </a>
+
+                        <a href="doctors.html#doctor2">
+                            Dr. Ajeesha
+                        </a>
+
+                        <a href="doctors.html#doctor3">
+                            Dr. Aparna Punathil
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <a href="about.html">
+                    About Us
+                </a>
+
+                <a href="faq.html">
+                    FAQ
+                </a>
+
+                <a href="contact.html">
+                    Contact Us
+                </a>
+
             </div>
 
-            <div class="clinic-logo">
-    <h2>Dr Sreekala's</h2>
-    <span>Smile Care</span>
-    <h4>Dental Clinic</h4>
-</div>
 
-        </a>
+            <!-- WhatsApp -->
+            <a href="tel:+919876543210">
+                Call now
+            </a>
 
 
-        <!-- Desktop Navigation -->
-        <div class="nav-links">
+            <!-- Mobile Menu Button -->
+            <button id="menuBtn" class="menu-btn">
+                ☰
+            </button>
+
+        </nav>
+
+
+        <!-- Mobile Navigation -->
+        <div id="mobileMenu" class="mobile-menu">
 
             <a href="index.html">
                 Home
             </a>
 
+            <a href="services.html">
+                Services
+            </a>
 
-            <!-- Services Dropdown -->
-            <div class="dropdown">
-
-                <a href="services.html" class="active">
-                    Services ▾
-                </a>
-
-                <div class="dropdown-menu">
-
-                    <a href="#implants">
-                         Implants and Fixed Prosthesis
-                    </a>
-
-                    <a href="#denture">
-                        Complete and Partial Denture
-                    </a>
-
-                    <a href="#root-canal">
-                        Root Canal Treatments
-                    </a>
-
-                    <a href="#filling">
-                        Dental Filling Extractions and surgical removal of impacted teeth
-
-
-                    <a href="#Biomimetics">
-                        Biomimetics
-                    </a>
-
-                    <a href="#Orthodontics">
-                       Orthodontics with smile correction
-                    </a>
-
-                    
-
-                    <a href="#illusion">
-                        Illusion Aligners
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <!-- Doctors Dropdown -->
-            <div class="dropdown">
-
-                <a href="doctors.html">
-                    Doctors ▾
-                </a>
-
-                <div class="dropdown-menu">
-
-                    <a href="doctors.html#sreekala">
-                        Dr. Sreekala
-                    </a>
-
-                    <a href="doctors.html#doctor2">
-                        Dr. Ajeesha
-                    </a>
-
-                    <a href="doctors.html#doctor3">
-                        Dr. Aparna Punathil
-                    </a>
-
-                </div>
-
-            </div>
-
+            <a href="doctors.html">
+                Doctors
+            </a>
 
             <a href="about.html">
                 About Us
@@ -129,98 +172,48 @@
                 Contact Us
             </a>
 
+            <a href="tel:+919876543210">
+                Contact us
+            </a>
+
         </div>
 
-
-        <!-- WhatsApp -->
-        <a href="https://wa.me/919876543210"
-           class="nav-button">
-
-            WhatsApp
-
-        </a>
+    </header>
 
 
-        <!-- Mobile Menu Button -->
-        <button id="menuBtn" class="menu-btn">
-            ☰
-        </button>
+    <!-- ================= PAGE HERO ================= -->
 
-    </nav>
+    <section class="service-page-hero">
 
+        <div class="container text-center">
 
-    <!-- Mobile Navigation -->
-    <div id="mobileMenu" class="mobile-menu">
+            <p class="breadcrumb text-yellow-700">
+                Home › Services
+            </p>
 
-        <a href="index.html">
-            Home
-        </a>
+            <h1 class="text-4xl md:text-5xl font-bold mt-3">
+                Our Dental Services
+            </h1>
 
-        <a href="services.html">
-            Services
-        </a>
+            <p class="max-w-2xl mx-auto mt-5 text-gray-600">
+                We provide a range of professional dental services
+                designed to maintain your oral health and give you
+                a confident smile.
+            </p>
 
-        <a href="doctors.html">
-            Doctors
-        </a>
+        </div>
 
-        <a href="about.html">
-            About Us
-        </a>
-
-        <a href="faq.html">
-            FAQ
-        </a>
-
-        <a href="contact.html">
-            Contact Us
-        </a>
-
-        <a href="https://wa.me/919876543210"
-           class="mobile-whatsapp">
-
-            WhatsApp Us
-
-        </a>
-
-    </div>
-
-</header>
+    </section>
 
 
-<!-- ================= PAGE HERO ================= -->
+    <!-- ================= SERVICES ================= -->
 
-<section class="service-page-hero">
+    <section class="section">
 
-    <div class="container text-center">
+        <div class="container">
 
-        <p class="breadcrumb text-yellow-700">
-            Home › Services
-        </p>
-
-        <h1 class="text-4xl md:text-5xl font-bold mt-3">
-            Our Dental Services
-        </h1>
-
-        <p class="max-w-2xl mx-auto mt-5 text-gray-600">
-            We provide a range of professional dental services
-            designed to maintain your oral health and give you
-            a confident smile.
-        </p>
-
-    </div>
-
-</section>
-
-
-<!-- ================= SERVICES ================= -->
-
-<section class="section">
-
-    <div class="container">
-
-        <!-- Intro -->
-        <!-- <div class="text-center max-w-3xl mx-auto mb-14">
+            <!-- Intro -->
+            <!-- <div class="text-center max-w-3xl mx-auto mb-14">
 
             <p class="breadcrumb">
                 Home › Services › Treatments
@@ -238,552 +231,520 @@
         </div> -->
 
 
-        <div class="service-page-grid">
+            <div class="service-page-grid">
 
 
-            <!-- ================= implant ================= -->
+                <!-- ================= implant ================= -->
 
-            <article id="implants"
-                     class="full-service-card reveal-card">
+                <article id="implants" class="full-service-card reveal-card">
 
-                <div class="full-service-image">
+                    <div class="full-service-image">
 
-                    <img
-                        src="images/implant.jpg"
-                        alt="Dental Check-up">
+                        <img src="images/implant.jpg" alt="Dental Check-up">
 
-                </div>
+                    </div>
 
-                <div class="full-service-content">
+                    <div class="full-service-content">
 
-                    <p class="card-breadcrumb">
-                        Home › Services › Implants and Fixed Prosthesis
-                    </p>
+                        <p class="card-breadcrumb">
+                            Home › Services › Implants and Fixed Prosthesis
+                        </p>
 
-                    <span class="service-number">
-                        01
-                    </span>
+                        <span class="service-number">
+                            01
+                        </span>
 
-                    <h2>
-                       Implants and Fixed Prosthesis
-                    </h2>
+                        <h2>
+                            Implants and Fixed Prosthesis
+                        </h2>
 
-                    <p>
-                        Dental implants and fixed prostheses are treatments
-                        used to replace missing or damaged teeth with strong,
-                        natural-looking restorations. They help restore chewing
-                        ability, improve speech, and enhance the appearance of your smile.
-                    </p>
+                        <p>
+                            Dental implants and fixed prostheses are treatments
+                            used to replace missing or damaged teeth with strong,
+                            natural-looking restorations. They help restore chewing
+                            ability, improve speech, and enhance the appearance of your smile.
+                        </p>
 
-                    <ul>
-                        <li>✔ The teeth and jawbone are examined.</li>
-                        <li>✔ An implant is placed into the jawbone when required.</li>
-                        <li>✔ An artificial tooth, crown, or bridge is attached.</li>
-                        <li>✔ The restoration is adjusted for proper fit and bite.</li>
-                    </ul>
+                        <ul>
+                            <li>✔ The teeth and jawbone are examined.</li>
+                            <li>✔ An implant is placed into the jawbone when required.</li>
+                            <li>✔ An artificial tooth, crown, or bridge is attached.</li>
+                            <li>✔ The restoration is adjusted for proper fit and bite.</li>
+                        </ul>
 
-                    <a href="https://wa.me/919876543210"
-                       class="service-contact-btn">
-                        Enquire About This Service →
-                    </a>
+                        <a href="tel:+919876543210">
 
-                </div>
+                            Enquire About This Service →
+                        </a>
 
-            </article>
+                    </div>
 
+                </article>
 
-            <!-- ================= DENTURE ================= -->
 
-            <article id="denture"
-                     class="full-service-card reverse reveal-card">
+                <!-- ================= DENTURE ================= -->
 
-                <div class="full-service-image">
+                <article id="denture" class="full-service-card reverse reveal-card">
 
-                    <img
-                        src="images/Denture.jpg"
-                        alt="Teeth Cleaning">
+                    <div class="full-service-image">
 
-                </div>
+                        <img src="images/Denture.jpg" alt="Teeth Cleaning">
 
-                <div class="full-service-content">
+                    </div>
 
-                    <p class="card-breadcrumb">
-                        Home › Services › Complete and Partial Denture
-                    </p>
+                    <div class="full-service-content">
 
-                    <span class="service-number">
-                        02
-                    </span>
+                        <p class="card-breadcrumb">
+                            Home › Services › Complete and Partial Denture
+                        </p>
 
-                    <h2>
-                        Complete and Partial Denture
-                    </h2>
+                        <span class="service-number">
+                            02
+                        </span>
 
-                    <p>
-                        Complete and partial dentures are removable dental
-                        appliances used to replace missing teeth.
-                        Complete dentures replace all the teeth in the upper or lower jaw,
-                        while partial dentures replace a few missing teeth and fit around 
-                        the remaining natural teeth.
-                    </p>
+                        <h2>
+                            Complete and Partial Denture
+                        </h2>
 
-                    <ul>
-                        <li>✔ The mouth and remaining teeth are examined.</li>
-                        <li>✔ An impression of the mouth is taken to create a custom denture.</li>
-                        <li>✔ The denture is prepared to fit the patient's mouth.</li>
-                        <li>✔ The denture is placed and adjusted for comfort and proper fit.</li>
-                    </ul>
+                        <p>
+                            Complete and partial dentures are removable dental
+                            appliances used to replace missing teeth.
+                            Complete dentures replace all the teeth in the upper or lower jaw,
+                            while partial dentures replace a few missing teeth and fit around
+                            the remaining natural teeth.
+                        </p>
 
-                    <a href="https://wa.me/919876543210"
-                       class="service-contact-btn">
-                        Enquire About This Service →
-                    </a>
+                        <ul>
+                            <li>✔ The mouth and remaining teeth are examined.</li>
+                            <li>✔ An impression of the mouth is taken to create a custom denture.</li>
+                            <li>✔ The denture is prepared to fit the patient's mouth.</li>
+                            <li>✔ The denture is placed and adjusted for comfort and proper fit.</li>
+                        </ul>
 
-                </div>
+                        <a href="tel:+919876543210">
 
-            </article>
+                            Enquire About This Service →
+                        </a>
 
+                    </div>
 
-            <!-- ================= ROOT CANAL ================= -->
+                </article>
 
-            <article id="root-canal"
-                     class="full-service-card reveal-card">
 
-                <div class="full-service-image">
+                <!-- ================= ROOT CANAL ================= -->
 
-                    <img
-                        src="images/Rootcanal.jpg"
-                        alt="Teeth Whitening">
+                <article id="root-canal" class="full-service-card reveal-card">
 
-                </div>
+                    <div class="full-service-image">
 
-                <div class="full-service-content">
+                        <img src="images/Rootcanal.jpg" alt="Teeth Whitening">
 
-                    <p class="card-breadcrumb">
-                        Home › Services › Root Canal Treatments
-                    </p>
+                    </div>
 
-                    <span class="service-number">
-                        03
-                    </span>
+                    <div class="full-service-content">
 
-                    <h2>
-                        Root canal Treatments
-                    </h2>
+                        <p class="card-breadcrumb">
+                            Home › Services › Root Canal Treatments
+                        </p>
 
-                    <p>
-                        Root canal treatment is a dental procedure used to treat 
-                        infection or damage inside a tooth. It involves removing 
-                        the infected pulp, cleaning and disinfecting the root canals, 
-                        and sealing them to preserve the natural tooth.
-                    </p>
+                        <span class="service-number">
+                            03
+                        </span>
 
-                    <ul>
-                        <li>✔ The affected tooth is examined and X-rays may be taken.</li>
-                        <li>✔ The infected or damaged pulp is removed.</li>
-                        <li>✔ The root canals are cleaned, disinfected, and filled.</li>
-                        <li>✔ A crown may be placed to protect and restore the tooth.</li>
-                    </ul>
+                        <h2>
+                            Root canal Treatments
+                        </h2>
 
-                    <a href="https://wa.me/919876543210"
-                       class="service-contact-btn">
-                        Enquire About This Service →
-                    </a>
+                        <p>
+                            Root canal treatment is a dental procedure used to treat
+                            infection or damage inside a tooth. It involves removing
+                            the infected pulp, cleaning and disinfecting the root canals,
+                            and sealing them to preserve the natural tooth.
+                        </p>
 
-                </div>
+                        <ul>
+                            <li>✔ The affected tooth is examined and X-rays may be taken.</li>
+                            <li>✔ The infected or damaged pulp is removed.</li>
+                            <li>✔ The root canals are cleaned, disinfected, and filled.</li>
+                            <li>✔ A crown may be placed to protect and restore the tooth.</li>
+                        </ul>
 
-            </article>
+                        <a href="tel:+919876543210">
 
+                            Enquire About This Service →
+                        </a>
 
-            <!-- ================= FILLING ================= -->
+                    </div>
 
-            <article id="filling"
-                     class="full-service-card reverse reveal-card">
+                </article>
 
-                <div class="full-service-image">
 
-                    <img
-                        src="images/Fillings.jpg"
-                        alt="Dental Filling">
+                <!-- ================= FILLING ================= -->
 
-                </div>
+                <article id="filling" class="full-service-card reverse reveal-card">
 
-                <div class="full-service-content">
+                    <div class="full-service-image">
 
-                    <p class="card-breadcrumb">
-                        Home › Services › Extractions and surgical removal of impacted teeth 
-                        
-                    </p>
+                        <img src="images/Fillings.jpg" alt="Dental Filling">
 
-                    <span class="service-number">
-                        04
-                    </span>
+                    </div>
 
-                    <h2>
-                        Extractions and surgical removal of impacted teeth
-Fillings
-                    </h2>
+                    <div class="full-service-content">
 
-                    <p>
-                        Tooth extraction involves removing a damaged,
-                        decayed, or problematic tooth from its socket. 
-                        Surgical removal of impacted teeth involves making a 
-                        small incision in the gum and, when necessary,
-                        removing some bone to extract teeth that have not erupted
-                        properly.
-                    </p>
+                        <p class="card-breadcrumb">
+                            Home › Services › Extractions and surgical removal of impacted teeth
 
-                    <ul>
-                        <li>✔ The tooth and surrounding tissues are examined, and X-rays may be taken.</li>
-                        <li>✔ Local anesthesia is administered to numb the area</li>
-                        <li>✔ The tooth is removed using simple or surgical techniques.</li>
-                        <li>✔ The area is cleaned, and stitches may be placed if required.</li>
-                    </ul>
+                        </p>
 
-                    <a href="https://wa.me/919876543210"
-                       class="service-contact-btn">
-                        Enquire About This Service →
-                    </a>
+                        <span class="service-number">
+                            04
+                        </span>
 
-                </div>
+                        <h2>
+                            Extractions and surgical removal of impacted teeth
+                            Fillings
+                        </h2>
 
-            </article>
+                        <p>
+                            Tooth extraction involves removing a damaged,
+                            decayed, or problematic tooth from its socket.
+                            Surgical removal of impacted teeth involves making a
+                            small incision in the gum and, when necessary,
+                            removing some bone to extract teeth that have not erupted
+                            properly.
+                        </p>
 
+                        <ul>
+                            <li>✔ The tooth and surrounding tissues are examined, and X-rays may be taken.</li>
+                            <li>✔ Local anesthesia is administered to numb the area</li>
+                            <li>✔ The tooth is removed using simple or surgical techniques.</li>
+                            <li>✔ The area is cleaned, and stitches may be placed if required.</li>
+                        </ul>
 
-            <!-- ================= biomimetics ================= -->
+                        <a href="tel:+919876543210">
 
-            <article id="Biomimetics"
-                     class="full-service-card reveal-card">
+                            Enquire About This Service →
+                        </a>
 
-                <div class="full-service-image">
+                    </div>
 
-                    <img
-                        src="images/Biomimetics.jpg"
-                        alt="Root Canal Treatment">
+                </article>
 
-                </div>
 
-                <div class="full-service-content">
+                <!-- ================= biomimetics ================= -->
 
-                    <p class="card-breadcrumb">
-                        Home › Services › Biomimetics
-                    </p>
+                <article id="Biomimetics" class="full-service-card reveal-card">
 
-                    <span class="service-number">
-                        05
-                    </span>
+                    <div class="full-service-image">
 
-                    <h2>
-                        Biomimetics
-                    </h2>
+                        <img src="images/Biomimetics.jpg" alt="Root Canal Treatment">
 
-                    <p>
-                        Biomimetic dentistry focuses on restoring damaged teeth
-                        by mimicking their natural structure, strength, 
-                        and function. It uses advanced materials and techniques 
-                        to preserve as much of the natural tooth as possible while 
-                        repairing cracks, fractures, and decay.
-                    </p>
+                    </div>
 
-                    <ul>
-                        <li>✔ The tooth is examined to assess the damage.</li>
-                        <li>✔ Damaged areas are carefully cleaned while preserving healthy tooth structure.</li>
-                        <li>✔ Bonding materials are applied in layers to rebuild the tooth.</li>
-                        <li>✔ The restoration is shaped and polished to match the natural tooth.</li>
-                    </ul>
+                    <div class="full-service-content">
 
-                    <a href="https://wa.me/919876543210"
-                       class="service-contact-btn">
-                        Enquire About This Service →
-                    </a>
+                        <p class="card-breadcrumb">
+                            Home › Services › Biomimetics
+                        </p>
 
-                </div>
+                        <span class="service-number">
+                            05
+                        </span>
 
-            </article>
+                        <h2>
+                            Biomimetics
+                        </h2>
 
+                        <p>
+                            Biomimetic dentistry focuses on restoring damaged teeth
+                            by mimicking their natural structure, strength,
+                            and function. It uses advanced materials and techniques
+                            to preserve as much of the natural tooth as possible while
+                            repairing cracks, fractures, and decay.
+                        </p>
 
-            <!-- ================= CROWN ================= -->
+                        <ul>
+                            <li>✔ The tooth is examined to assess the damage.</li>
+                            <li>✔ Damaged areas are carefully cleaned while preserving healthy tooth structure.</li>
+                            <li>✔ Bonding materials are applied in layers to rebuild the tooth.</li>
+                            <li>✔ The restoration is shaped and polished to match the natural tooth.</li>
+                        </ul>
 
-            <article id="Orthodontics"
-                     class="full-service-card reverse reveal-card">
+                        <a href="tel:+919876543210">
 
-                <div class="full-service-image">
+                            Enquire About This Service →
+                        </a>
 
-                    <img
-                        src="images/Ortho.jpg"
-                        alt="Ortho">
+                    </div>
 
-                </div>
+                </article>
 
-                <div class="full-service-content">
 
-                    <p class="card-breadcrumb">
-                        Home › Services › Orthodontics with smile correction
-                    </p>
+                <!-- ================= CROWN ================= -->
 
-                    <span class="service-number">
-                        06
-                    </span>
+                <article id="Orthodontics" class="full-service-card reverse reveal-card">
 
-                    <h2>
-                        Orthodontics and smile correction
-                    </h2>
+                    <div class="full-service-image">
 
-                    <p>
-                        Orthodontics with smile correction focuses on aligning
-                        teeth and correcting bite problems to improve the 
-                        appearance and function of the smile. The treatment 
-                        may involve braces, clear aligners, or other orthodontic 
-                        appliances to gradually move teeth into their proper positions.
-                    </p>
+                        <img src="images/Ortho.jpg" alt="Ortho">
 
-                    <ul>
-                        <li>✔ Teeth, jaw alignment, and bite are assessed.</li>
-                        <li>✔ A suitable orthodontic treatment is selected.</li>
-                        <li>✔ Braces or clear aligners are used to move teeth gradually.</li>
-                        <li>✔ The alignment is checked, and retainers may be provided to maintain the results.</li>
-                    </ul>
+                    </div>
 
-                    <a href="https://wa.me/919876543210"
-                       class="service-contact-btn">
-                        Enquire About This Service →
-                    </a>
+                    <div class="full-service-content">
 
-                </div>
+                        <p class="card-breadcrumb">
+                            Home › Services › Orthodontics with smile correction
+                        </p>
 
-            </article>
+                        <span class="service-number">
+                            06
+                        </span>
 
+                        <h2>
+                            Orthodontics and smile correction
+                        </h2>
 
-            <!-- ================= EXTRACTION ================= -->
+                        <p>
+                            Orthodontics with smile correction focuses on aligning
+                            teeth and correcting bite problems to improve the
+                            appearance and function of the smile. The treatment
+                            may involve braces, clear aligners, or other orthodontic
+                            appliances to gradually move teeth into their proper positions.
+                        </p>
 
-            <article id="illusion"
-                     class="full-service-card reveal-card">
+                        <ul>
+                            <li>✔ Teeth, jaw alignment, and bite are assessed.</li>
+                            <li>✔ A suitable orthodontic treatment is selected.</li>
+                            <li>✔ Braces or clear aligners are used to move teeth gradually.</li>
+                            <li>✔ The alignment is checked, and retainers may be provided to maintain the results.</li>
+                        </ul>
 
-                <div class="full-service-image">
+                        <a href="tel:+919876543210">
 
-                    <img
-                        src="images/Alligner.jpg"
-                        alt="Tooth Extraction">
+                            Enquire About This Service →
+                        </a>
 
-                </div>
+                    </div>
 
-                <div class="full-service-content">
+                </article>
 
-                    <p class="card-breadcrumb">
-                        Home › Services › Illusion Aligners
-                    </p>
 
-                    <span class="service-number">
-                        07
-                    </span>
+                <!-- ================= EXTRACTION ================= -->
 
-                    <h2>
-                       Illusion Alligners
-                    </h2>
+                <article id="illusion" class="full-service-card reveal-card">
 
-                    <p>
-                        Invisible aligners are transparent,
-                        removable dental trays used to gradually straighten teeth 
-                        and correct minor to moderate alignment problems. 
-                        They are custom-made to fit the patient's teeth and 
-                        are replaced periodically to guide the teeth into their 
-                        desired positions.
-                    </p>
+                    <div class="full-service-image">
 
-                    <ul>
-                        <li>✔ The teeth and bite are examined.</li>
-                        <li>✔ A digital scan or impression is taken to create a treatment plan.</li>
-                        <li>✔ Custom-made transparent aligners are prepared.</li>
-                        <li>✔ Aligners are worn as instructed, with regular dental check-ups to monitor progress.</li>
-                    </ul>
+                        <img src="images/Alligner.jpg" alt="Tooth Extraction">
 
-                    <a href="https://wa.me/919876543210"
-                       class="service-contact-btn">
-                        Enquire About This Service →
-                    </a>
+                    </div>
 
-                </div>
+                    <div class="full-service-content">
 
-            </article>
+                        <p class="card-breadcrumb">
+                            Home › Services › Illusion Aligners
+                        </p>
 
+                        <span class="service-number">
+                            07
+                        </span>
 
+                        <h2>
+                            Illusion Alligners
+                        </h2>
 
-        </div>
+                        <p>
+                            Invisible aligners are transparent,
+                            removable dental trays used to gradually straighten teeth
+                            and correct minor to moderate alignment problems.
+                            They are custom-made to fit the patient's teeth and
+                            are replaced periodically to guide the teeth into their
+                            desired positions.
+                        </p>
 
-    </div>
+                        <ul>
+                            <li>✔ The teeth and bite are examined.</li>
+                            <li>✔ A digital scan or impression is taken to create a treatment plan.</li>
+                            <li>✔ Custom-made transparent aligners are prepared.</li>
+                            <li>✔ Aligners are worn as instructed, with regular dental check-ups to monitor progress.
+                            </li>
+                        </ul>
 
-</section>
+                        <a href="tel:+919876543210">
+                            Enquire About This Service →
+                        </a>
 
+                    </div>
 
-<!-- ================= CTA ================= -->
+                </article>
 
-<section class="cta">
 
-    <div class="container">
-
-        <p>
-            Home › Services › Contact
-        </p>
-
-        <h2>
-            Need the Right Dental Care?
-        </h2>
-
-        <p>
-            Contact Smile Care Dental Clinic to learn more
-            about our dental services.
-        </p>
-
-        <div class="cta-buttons">
-
-            <a href="https://wa.me/919876543210"
-               class="cta-white-btn">
-
-                💬 WhatsApp Us
-
-            </a>
-
-            <a href="tel:+919876543210"
-               class="cta-outline-btn">
-
-                📞 Call Now
-
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- ================= FOOTER ================= -->
-
-<footer class="footer">
-
-    <div class="container footer-grid">
-
-
-        <!-- About -->
-        <div>
-
-            <div class="footer-logo">
-
-                <div class="logo-icon">
-                    🦷
-                </div>
-
-                <div>
-                    <h3>Smile Care</h3>
-                    <span>Dental Clinic</span>
-                </div>
 
             </div>
 
+        </div>
+
+    </section>
+
+
+    <!-- ================= CTA ================= -->
+
+    <section class="cta">
+
+        <div class="container">
+
             <p>
-                Dr. Sreekala's Smile Care Dental Clinic provides
-                professional and personalized dental care for
-                you and your family.
+                Home › Services › Contact
             </p>
 
-        </div>
-
-
-        <!-- Quick Links -->
-        <div>
-
-            <h3>Quick Links</h3>
-
-            <a href="index.html">Home</a>
-
-            <a href="services.html">Services</a>
-
-            <a href="doctors.html">Doctors</a>
-
-            <a href="about.html">About Us</a>
-
-            <a href="faq.html">FAQ</a>
-
-            <a href="contact.html">Contact Us</a>
-
-        </div>
-
-
-        <!-- Services -->
-        <div>
-
-            <h3>Services</h3>
-
-            <a href="#implants">Implants and Fixed Prosthesis</a>
-
-            <a href="#denture">Complete And Partial Denture</a>
-
-            <a href="#root-canal">Rootcanal Treatments</a>
-
-            <a href="#filling">Extraction and Surgical removal of impacted teeth</a>
-
-            <a href="#Biomimetics">Biomimetics</a>
-
-            <a href="#Orthodontics">Orthodontics with smile correction</a>
-
-            <a href="#illusion">Illusion Alligners</a>
-            
-            
-            
-
-        </div>
-
-
-        <!-- Contact -->
-        <div>
-
-            <h3>Contact Us</h3>
+            <h2>
+                Need the Right Dental Care?
+            </h2>
 
             <p>
-                📍 Your Clinic Address
+                Contact Smile Care Dental Clinic to learn more
+                about our dental services.
             </p>
 
-            <p>
-                📞
-                <a href="tel:+919876543210">
-                    +91 98765 43210
+            <div class="cta-buttons">
+
+
+
+                <a href="tel:+919876543210" class="cta-outline-btn">
+
+                    📞 Call Now
+
                 </a>
-            </p>
 
-            <p>
-                ✉️
-                <a href="mailto:info@smilecare.com">
-                    info@smilecare.com
-                </a>
-            </p>
-
-            <a href="https://wa.me/919876543210"
-               class="footer-whatsapp">
-
-                Whatsapp Us
-
-            </a>
+            </div>
 
         </div>
 
-    </div>
+    </section>
 
 
-    <div class="footer-bottom">
+    <!-- ================= FOOTER ================= -->
 
-        <p>
-            © 2026 Smile Care Dental Clinic.
-            All Rights Reserved. 
-        </p>
+    <footer class="footer">
 
-    </div>
-
-</footer>
+        <div class="container footer-grid">
 
 
-<!-- JavaScript -->
-<script src="script.js"></script>
+            <!-- About -->
+            <div>
+
+                <div class="footer-logo">
+
+                    <div class="logo-icon">
+                        🦷
+                    </div>
+
+                    <div>
+                        <h3>Smile Care</h3>
+                        <span>Dental Clinic</span>
+                    </div>
+
+                </div>
+
+                <p>
+                    Dr. Sreekala's Smile Care Dental Clinic provides
+                    professional and personalized dental care for
+                    you and your family.
+                </p>
+
+            </div>
+
+
+            <!-- Quick Links -->
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="services.html">Services</a>
+
+                <a href="doctors.html">Doctors</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="faq.html">FAQ</a>
+
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+
+            <!-- Services -->
+            <div>
+
+                <h3>Services</h3>
+
+                <a href="#implants">Implants and Fixed Prosthesis</a>
+
+                <a href="#denture">Complete And Partial Denture</a>
+
+                <a href="#root-canal">Rootcanal Treatments</a>
+
+                <a href="#filling">Extraction and Surgical removal of impacted teeth</a>
+
+                <a href="#Biomimetics">Biomimetics</a>
+
+                <a href="#Orthodontics">Orthodontics with smile correction</a>
+
+                <a href="#illusion">Illusion Alligners</a>
+
+
+
+
+            </div>
+
+
+            <!-- Contact -->
+            <div>
+
+                <h3>Contact Us</h3>
+
+                <p>
+                    📍 Your Clinic Address
+                </p>
+
+                <p>
+                    📞
+                    <a href="tel:+919876543210">
+                        +91 98765 43210
+                    </a>
+                </p>
+
+                <p>
+                    ✉️
+                    <a href="mailto:info@smilecare.com">
+                        info@smilecare.com
+                    </a>
+                </p>
+
+
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Smile Care Dental Clinic.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
 
 </body>
-</html>
 
+</html>

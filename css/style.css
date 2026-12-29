@@ -1,4 +1,3 @@
-
 /* =========================================
    RESET
 ========================================= */
@@ -74,7 +73,7 @@ a {
     color: var(--dark);
 }
 
-.section-heading > p:last-child {
+.section-heading>p:last-child {
     color: var(--text);
     max-width: 650px;
     margin: 12px auto 0;
@@ -135,6 +134,7 @@ a {
     font-size: 11px;
     color: var(--primary-dark);
 }
+
 /* Clinic Logo */
 .clinic-logo {
     display: flex;
@@ -188,21 +188,22 @@ a {
         letter-spacing: 3px;
     }
 }
+
 .nav-links {
     display: flex;
     align-items: center;
     gap: 28px;
 }
 
-.nav-links > a,
-.dropdown > a {
+.nav-links>a,
+.dropdown>a {
     font-size: 15px;
     font-weight: 500;
     transition: 0.3s;
 }
 
-.nav-links > a:hover,
-.dropdown > a:hover,
+.nav-links>a:hover,
+.dropdown>a:hover,
 .nav-links .active {
     color: var(--primary-dark);
 }
@@ -288,12 +289,10 @@ a {
     align-items: center;
 
     background-image:
-        linear-gradient(
-            90deg,
+        linear-gradient(90deg,
             rgba(0, 0, 0, 0.72) 0%,
             rgba(0, 0, 0, 0.52) 45%,
-            rgba(0, 0, 0, 0.15) 100%
-        ),
+            rgba(0, 0, 0, 0.15) 100%),
         url("../images/hero.png");
     opacity: 0.8;
     background-size: cover;
@@ -564,8 +563,8 @@ a {
     margin-bottom: 10px;
 }
 
-.card-content > p:not(.card-breadcrumb),
-.doctor-content > p:not(.card-breadcrumb) {
+.card-content>p:not(.card-breadcrumb),
+.doctor-content>p:not(.card-breadcrumb) {
     color: var(--text);
     font-size: 14px;
 }
@@ -708,19 +707,19 @@ a {
     font-size: 12px;
 }
 
-.footer-grid > div > h3 {
+.footer-grid>div>h3 {
     color: white;
     margin-bottom: 20px;
 }
 
-.footer-grid > div > a {
+.footer-grid>div>a {
     display: block;
     margin-bottom: 10px;
     font-size: 14px;
     transition: 0.3s;
 }
 
-.footer-grid > div > a:hover {
+.footer-grid>div>a:hover {
     color: var(--primary);
 }
 
@@ -778,6 +777,7 @@ a {
         opacity: 0;
         transform: translateY(40px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -789,6 +789,7 @@ a {
         opacity: 0;
         transform: translateX(80px);
     }
+
     to {
         opacity: 1;
         transform: translateX(0);
@@ -796,9 +797,12 @@ a {
 }
 
 @keyframes floating {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translateY(0);
     }
+
     50% {
         transform: translateY(-12px);
     }
@@ -893,7 +897,7 @@ a {
     margin-bottom: 15px;
 }
 
-.full-service-content > p:not(.card-breadcrumb) {
+.full-service-content>p:not(.card-breadcrumb) {
     color: var(--text);
     line-height: 1.8;
     margin-bottom: 20px;
@@ -1048,7 +1052,7 @@ a {
     margin-top: 8px;
 }
 
-.profile-details > p:not(.doctor-qualification) {
+.profile-details>p:not(.doctor-qualification) {
     color: var(--text);
     font-size: 15px;
     line-height: 1.8;
@@ -1318,7 +1322,7 @@ a {
     align-items: stretch;
 }
 
-.contact-info > p:not(.breadcrumb) {
+.contact-info>p:not(.breadcrumb) {
     color: var(--text);
     margin-bottom: 25px;
     line-height: 1.7;
@@ -1338,7 +1342,7 @@ a {
     border-bottom: 1px solid #eee7d7;
 }
 
-.contact-line > span {
+.contact-line>span {
     width: 48px;
     height: 48px;
     border-radius: 50%;
@@ -1409,7 +1413,7 @@ a {
     margin: 12px 0;
 }
 
-.contact-panel > p:not(.breadcrumb) {
+.contact-panel>p:not(.breadcrumb) {
     color: var(--text);
     margin-bottom: 25px;
     line-height: 1.7;
@@ -1724,7 +1728,7 @@ a {
         font-size: 17px;
     }
 
-    .profile-details > p:not(.doctor-qualification) {
+    .profile-details>p:not(.doctor-qualification) {
         font-size: 14px;
     }
 
@@ -1925,7 +1929,7 @@ span {
         gap: 15px;
     }
 
-    .hero-stats > div {
+    .hero-stats>div {
         min-width: 0;
     }
 
@@ -2000,6 +2004,7 @@ span {
     }
 
 }
+
 /* =========================================
    FIX NAVBAR GAP WHILE SCROLLING
 ========================================= */
