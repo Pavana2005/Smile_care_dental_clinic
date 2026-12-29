@@ -1947,3 +1947,36 @@ span {
     }
 
 }
+/* =========================================
+   FIX NAVBAR GAP WHILE SCROLLING
+========================================= */
+
+html,
+body {
+    margin: 0;
+    padding-top: 0;
+}
+
+.navbar {
+    position: fixed;
+    top: 0 !important;
+    z-index: 9999;
+    margin-top: 0 !important;
+}
+
+/* Mobile navbar fix */
+@media (max-width: 650px) {
+
+    body {
+        padding-top: 0;
+    }
+
+    .navbar {
+        top: 0 !important;
+        left: 5px;
+        right: 5px;
+        width: auto;
+        margin-top: 0 !important;
+    }
+
+}
