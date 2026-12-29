@@ -135,7 +135,59 @@ a {
     font-size: 11px;
     color: var(--primary-dark);
 }
+/* Clinic Logo */
+.clinic-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.1;
+    cursor: pointer;
+}
 
+.clinic-logo h2 {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #174c50;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.clinic-logo span {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: bold;
+    font-style: italic;
+    color: #c49a58;
+    margin-top: 2px;
+    letter-spacing: 1px;
+}
+
+.clinic-logo h4 {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    color: #174c50;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin: 5px 0 0;
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+    .clinic-logo h2 {
+        font-size: 18px;
+    }
+
+    .clinic-logo span {
+        font-size: 20px;
+    }
+
+    .clinic-logo h4 {
+        font-size: 8px;
+        letter-spacing: 3px;
+    }
+}
 .nav-links {
     display: flex;
     align-items: center;
