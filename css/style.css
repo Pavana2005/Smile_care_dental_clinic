@@ -4,7 +4,7 @@
 ========================================= */
 
 * {
-    margin: 10px;
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
@@ -278,7 +278,6 @@ a {
 
 .hero {
     position: relative;
-
     width: 100%;
     min-height: calc(100vh - 24px);
 
@@ -290,15 +289,26 @@ a {
     background-image:
         linear-gradient(
             90deg,
-            rgba(0, 0, 0, 0.72) 0%,
-            rgba(0, 0, 0, 0.52) 45%,
-            rgba(0, 0, 0, 0.15) 100%
+            rgba(0, 0, 0, 0.45) 0%,
+            rgba(0, 0, 0, 0.25) 45%,
+            rgba(0, 0, 0, 0.05) 100%
         ),
         url("../images/hero.png");
 
     background-size: cover;
-    background-position: center;
+    background-position: center center;
     background-repeat: no-repeat;
+}
+
+/* Mobile responsive */
+@media (max-width: 650px) {
+    .hero {
+        min-height: 100vh;
+        padding: 130px 20px 60px;
+
+        background-size: cover;
+        background-position: center center;
+    }
 }
 
 /* Hero Container */
@@ -408,6 +418,7 @@ a {
 /* Hide Old Hero Image */
 
 .hero-image {
+    opacity: 0.2;
     display: none;
 }
 
